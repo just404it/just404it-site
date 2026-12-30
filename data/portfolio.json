@@ -45,7 +45,8 @@
     "width": 980,
     "height": 733
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "ancient-temple-of-the-sacred-snails",
@@ -63,7 +64,7 @@
   "role": "Game creator",
   "description": "A one-day game, made just before Bundle Kitt.",
   "image": "assets/work/ancient-temple-of-the-sacred-snails.webp",
-  "alt": "Ancient Temple of the Sacred Snails · project artwork",
+  "alt": "A pink snail fills the foreground of a stone maze.",
   "links": [
    {
     "label": "itch.io",
@@ -87,7 +88,7 @@
   "role": "Co-creator",
   "description": "A folk game for a deck of cards and a few willing players.",
   "image": "assets/work/punishment.webp",
-  "alt": "Punishment · project artwork",
+  "alt": "Playing cards cover a sepia illustration of two people.",
   "links": [
    {
     "label": "Game Jolt",
@@ -111,7 +112,7 @@
   "role": "Game creator",
   "description": "An experiment with colors and sounds. Oh wow!",
   "image": "assets/work/par-t-babe-e.webp",
-  "alt": "Pink and yellow figures at a pixel party.",
+  "alt": "Pink, green and yellow figures dance beneath the Par-T Babe-E title.",
   "links": [
    {
     "label": "itch.io",
@@ -139,7 +140,7 @@
   "role": "Co-creator",
   "description": "fish yum!",
   "image": "assets/work/mermay.webp",
-  "alt": "A green fish in a pink skirt.",
+  "alt": "A green fish wears a pink dress and a yellow bow.",
   "links": [
    {
     "label": "itch.io",
@@ -192,7 +193,7 @@
   "role": "Co-creator",
   "description": "ASMR game about a tooth having tooth problems.",
   "image": "assets/work/moist-curds.webp",
-  "alt": "Moist Curds · project artwork",
+  "alt": "Rows of teeth frame a dark room with a tiny white tooth inside.",
   "links": [
    {
     "label": "itch.io",
@@ -201,6 +202,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/moistcurds/258245"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/moist-curds-scene-1.webp",
+    "alt": "A single tooth stands in a dark chamber ringed by teeth.",
+    "width": 1018,
+    "height": 763
    }
   ]
  },
@@ -219,7 +228,7 @@
   "role": "Co-creator",
   "description": "People sent me art, sound, designs and stories. I stitched them together into a playable collage.",
   "image": "assets/work/rock-soup.webp",
-  "alt": "Rock Soup · project artwork",
+  "alt": "Yellow letters spell Rock Soup against pink and orange spots.",
   "links": [
    {
     "label": "Game Jolt",
@@ -243,7 +252,7 @@
   "role": "Game creator",
   "description": "An experiment.",
   "image": "assets/work/smb.webp",
-  "alt": "SMB · project artwork",
+  "alt": "Red and blue rectangles alternate above two yellow squares.",
   "links": [
    {
     "label": "itch.io",
@@ -285,7 +294,8 @@
     "label": "itch.io",
     "url": "https://seeminglypointless.itch.io/molochzero"
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "fox-box",
@@ -345,7 +355,7 @@
   "role": "Game creator",
   "description": "Help Baby CEO Chickpeep through a building full of bad food.",
   "image": "assets/work/ifc.webp",
-  "alt": "",
+  "alt": "Pixel characters cross a factory floor above the words Innovative Food Company.",
   "links": [
    {
     "label": "itch.io",
@@ -442,7 +452,7 @@
   "role": "Co-creator",
   "description": "A cooperative folk game about boredom. The first rule is to avoid playing it.",
   "image": "assets/work/hot-cup.webp",
-  "alt": "Three hands reach for a blue cup.",
+  "alt": "Three bright hands reach toward a blue cup.",
   "links": [
    {
     "label": "itch.io",
@@ -470,7 +480,7 @@
   "role": "Co-creator",
   "description": "Say “hi” to the Polite Drifter. He’ll say “hi” back.",
   "image": "assets/work/hi-polite-drifter.webp",
-  "alt": "The three characters of Hi Polite Drifter playing music.",
+  "alt": "Five musicians stand beneath the Hi Polite Drifter title.",
   "links": [
    {
     "label": "itch.io",
@@ -479,6 +489,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/hi-polite-drifter/227384"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/hi-polite-drifter-still-1.webp",
+    "alt": "Three choices appear along the bottom of a street scene.",
+    "width": 1917,
+    "height": 1079
    }
   ]
  },
@@ -533,6 +551,15 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/ten-games-you-can-play-with-business-cards/191660"
    }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/ten-games-you-can-play-with-business-cards-still-1.webp",
+    "alt": "A folded copy of Ten Games You Can Play With Business Cards.",
+    "width": 720,
+    "height": 960
+   }
   ]
  },
  {
@@ -551,7 +578,7 @@
   "role": "Game creator",
   "description": "Build a tower to help a village of gummy bears escape. Made for Candy Jam in 2014.",
   "image": "assets/work/gummy-bear-saga-the-candy-block-scroller.webp",
-  "alt": "",
+  "alt": "A green gummy bear climbs a stack of candy blocks in front of a volcano.",
   "links": [
    {
     "label": "itch.io",
@@ -560,6 +587,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/gummy-bear-saga-the-candy-block-scroller/22683"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/gummy-bear-saga-the-candy-block-scroller-scene-1.webp",
+    "alt": "A gummy bear dodges falling candy in front of an erupting volcano.",
+    "width": 654,
+    "height": 491
+   },
+   {
+    "image": "assets/work/gummy-bear-saga-the-candy-block-scroller-scene-2.webp",
+    "alt": "The Gummy Bear Saga title and a prompt to press Space.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -579,7 +620,7 @@
   "role": "",
   "description": "A game version of 4′33″.",
   "image": "assets/work/433-exe.webp",
-  "alt": "The 4′33″ timer on a black screen.",
+  "alt": "A digital timer reads 4:33 on a black screen.",
   "links": [
    {
     "label": "itch.io",
@@ -651,7 +692,7 @@
   "role": "Game creator",
   "description": "Print a map, mark your location or be lost forever.",
   "image": "assets/work/nivearum.webp",
-  "alt": "A dark winged figure in a black-and-white film frame.",
+  "alt": "A dark figure appears inside a grainy black-and-white film frame.",
   "links": [
    {
     "label": "itch.io",
@@ -678,7 +719,7 @@
   "role": "Game creator",
   "description": "Don’t let go.",
   "image": "assets/work/dont-let-go.webp",
-  "alt": "Two pixel figures reach for each other.",
+  "alt": "Two pixel figures face each other against a cloudy sky.",
   "links": [
    {
     "label": "itch.io",
@@ -705,7 +746,7 @@
   "role": "Co-creator",
   "description": "A variation on the card game King’s Cup.",
   "image": "assets/work/predetermined-kings.webp",
-  "alt": "Predetermined Kings · project artwork",
+  "alt": "Playing cards fan out in a circle under blue light.",
   "links": []
  },
  {
@@ -748,7 +789,7 @@
   "role": "Game creator",
   "description": "Switch between five views of the same set of assets.",
   "image": "assets/work/prodigious-loom.webp",
-  "alt": "An orange geometric shape suspended above blue waves.",
+  "alt": "An orange geometric shape hangs above a blue horizon.",
   "links": [
    {
     "label": "itch.io",
@@ -757,6 +798,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/prodigious-loom/63336"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/prodigious-loom-still-1.webp",
+    "alt": "A faceted shape hangs in a grainy gray landscape.",
+    "width": 898,
+    "height": 675
    }
   ]
  },
@@ -778,7 +827,7 @@
   "role": "Co-creator",
   "description": "Three games, one title. Each of us made our own version.",
   "image": "assets/work/cheeseburger-in-paradise.webp",
-  "alt": "The game title ripples across a stack of cheeseburgers.",
+  "alt": "The Cheeseburger Paradise title stretches across a stack of burgers.",
   "links": [
    {
     "label": "itch.io",
@@ -807,7 +856,7 @@
   "role": "Game creator",
   "description": "again.",
   "image": "assets/work/tomatoes.webp",
-  "alt": "Tomatoes · project artwork",
+  "alt": "The title fills a close-up of red tomatoes.",
   "links": [
    {
     "label": "itch.io",
@@ -835,7 +884,7 @@
   "role": "Game creator",
   "description": "A music game about dead cats.",
   "image": "assets/work/itll-all-be-ok.webp",
-  "alt": "A tiny white figure stands among falling shapes in the dark.",
+  "alt": "A small white figure floats among falling shapes in the dark.",
   "links": [
    {
     "label": "itch.io",
@@ -862,7 +911,7 @@
   "role": "Game creator",
   "description": "An interactive story in Twine about a boy, a girl and a general.",
   "image": "assets/work/i-can-feel-it-coming-in-the-air-tonight.webp",
-  "alt": "I Can Feel It Coming In the Air Tonight · project artwork",
+  "alt": "Blue choices interrupt a passage of white text about a pier.",
   "links": [
    {
     "label": "itch.io",
@@ -918,8 +967,8 @@
   ],
   "role": "Designer and crayon folk-artist",
   "description": "An arcade game about fighting back against a band of bullies.",
-  "image": "",
-  "alt": "",
+  "image": "assets/work/going-ham.webp",
+  "alt": "A rabbit stands in an alley beneath the hand-drawn Going H.A.M. title.",
   "links": [
    {
     "label": "Game Jolt",
@@ -943,7 +992,7 @@
   "role": "Assembly",
   "description": "A game of Snake played on a stock photograph.",
   "image": "assets/work/snack.webp",
-  "alt": "Snack · project artwork",
+  "alt": "A stock photograph of a woman holding a blue mug fills the game screen.",
   "links": [
    {
     "label": "itch.io",
@@ -971,7 +1020,7 @@
   "role": "Co-creator",
   "description": "Seven years after her father’s last race, Salmontha takes her turn.",
   "image": "assets/work/you-dont-know-the-half-of-it-fins-of-the-father.webp",
-  "alt": "An eagle dives for a fish.",
+  "alt": "An eagle grips a fish against a sunset sky.",
   "links": [
    {
     "label": "itch.io",
@@ -980,6 +1029,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/Fins/39976"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/you-dont-know-the-half-of-it-fins-of-the-father-still-1.webp",
+    "alt": "A fish waits at the starting line between two spectators.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -999,7 +1056,7 @@
   "role": "Game creator",
   "description": "You wipe the sweat from your head.",
   "image": "assets/work/burn-baby-burn.webp",
-  "alt": "Burn Baby Burn · project artwork",
+  "alt": "A few short lines of text appear against black.",
   "links": [
    {
     "label": "itch.io",
@@ -1056,7 +1113,8 @@
     "width": 980,
     "height": 551
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "computer-pupdog",
@@ -1074,7 +1132,7 @@
   "role": "Co-creator",
   "description": "Mom wanted a dog. The cats had other ideas. So we made her one.",
   "image": "assets/work/computer-pupdog.webp",
-  "alt": "A white pixel dog on a pink background dotted with hearts.",
+  "alt": "A pixel dog leaps between two pink hearts.",
   "links": [
    {
     "label": "itch.io",
@@ -1101,7 +1159,7 @@
   "role": "Co-creator",
   "description": "Run around on all fours, flipping off other hermits’ shells and fighting over a heavy sack. This yard is only big enough for one hermit team.",
   "image": "assets/work/hermitug.webp",
-  "alt": "Hermitug · project artwork",
+  "alt": "Players wear brightly colored cardboard shells on a lawn.",
   "links": [
    {
     "label": "itch.io",
@@ -1128,7 +1186,7 @@
   "role": "Co-creator",
   "description": "A party game for a room full of aliens.",
   "image": "assets/work/2001-a-space-masquerade.webp",
-  "alt": "2001: A Space Masquerade · project artwork",
+  "alt": "Players wear glowing glasses at an outdoor masquerade.",
   "links": [
    {
     "label": "itch.io",
@@ -1138,7 +1196,8 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/2001-a-space-masquerade/73174"
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "bottom_feeders-games",
@@ -1176,7 +1235,7 @@
   "role": "Co-creator",
   "description": "The kingdom is in trouble! Time to fall in some pits!",
   "image": "assets/work/pit-adventure.webp",
-  "alt": "",
+  "alt": "A bird swoops over small purple figures in the desert.",
   "links": [
    {
     "label": "itch.io",
@@ -1185,6 +1244,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/pit-adventure/34088"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/pit-adventure-scene-1.webp",
+    "alt": "A tiny purple figure falls between the walls of a pit.",
+    "width": 600,
+    "height": 300
    }
   ]
  },
@@ -1205,7 +1272,7 @@
   "role": "Co-designer and artist",
   "description": "A dog with a rocket strapped to its back.",
   "image": "assets/work/ruff-rocket-ride.webp",
-  "alt": "",
+  "alt": "A white dog with a red rocket on its back stands in a clearing.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1231,7 +1298,7 @@
   "role": "Game creator",
   "description": "Find your way out of a starship tomb.",
   "image": "assets/work/respire.webp",
-  "alt": "",
+  "alt": "A lone figure in a white suit drifts among broken structures.",
   "links": [
    {
     "label": "itch.io",
@@ -1240,6 +1307,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/respire/32975"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/respire-scene-1.webp",
+    "alt": "A figure in a white suit drifts past jagged beams.",
+    "width": 1680,
+    "height": 1050
+   },
+   {
+    "image": "assets/work/respire-scene-2.webp",
+    "alt": "A pale figure drifts above the wreckage.",
+    "width": 1680,
+    "height": 1050
    }
   ]
  },
@@ -1259,7 +1340,7 @@
   "role": "Game creator",
   "description": "Change channels until you get sick of it!",
   "image": "assets/work/channel-surfer.webp",
-  "alt": "The Channel Surfer title in pink and blue.",
+  "alt": "The Channel Surfer menu splits a TV screen into three colors.",
   "links": [
    {
     "label": "itch.io",
@@ -1268,6 +1349,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/channel-surfer/32002"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/channel-surfer-scene-1.webp",
+    "alt": "An astronaut floats between curling blue shapes on a TV screen.",
+    "width": 640,
+    "height": 480
+   },
+   {
+    "image": "assets/work/channel-surfer-scene-2.webp",
+    "alt": "An astronaut jumps over a crater on the magenta channel.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -1310,7 +1405,7 @@
   "role": "Game creator",
   "description": "A set of group rules for watching Birdemic.",
   "image": "assets/work/birdemic-drinking-game.webp",
-  "alt": "Birdemic Drinking Game · project artwork",
+  "alt": "Handwritten game rules and a narrow orange box sit on a table.",
   "links": []
  },
  {
@@ -1329,7 +1424,7 @@
   "role": "Co-creator",
   "description": "Garugol, Lord of Shadows, just got promoted.",
   "image": "assets/work/garugol-lord-of-shadows-executively-appointed-arch-duke-of-the-pyramid-realm.webp",
-  "alt": "A party in a kitchen.",
+  "alt": "A wizard and a pink creature stand beneath a party banner in a kitchen.",
   "links": [
    {
     "label": "itch.io",
@@ -1338,6 +1433,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/garugol-lord-of-shadows-executively-appointed-arch-duke-of-the-pyramid-realm/29047"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/garugol-lord-of-shadows-executively-appointed-arch-duke-of-the-pyramid-realm-still-1.webp",
+    "alt": "A wizard stands between columns of floating diamonds.",
+    "width": 640,
+    "height": 480
+   },
+   {
+    "image": "assets/work/garugol-lord-of-shadows-executively-appointed-arch-duke-of-the-pyramid-realm-scene-1.webp",
+    "alt": "The wizard stands in a kitchen full of purple cabinets.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -1357,7 +1466,7 @@
   "role": "Game creator",
   "description": "An exercise in futility.",
   "image": "assets/work/cat-herder.webp",
-  "alt": "",
+  "alt": "The words Cat Herder fill the screen in purple crayon.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1382,7 +1491,7 @@
   "role": "Game creator",
   "description": "Help your mamma find something to eat.",
   "image": "assets/work/rodent-queens-eat-their-offspring.webp",
-  "alt": "A purple rat confronts her daughter.",
+  "alt": "A giant purple rat asks her daughter to bring her humans.",
   "links": [
    {
     "label": "itch.io",
@@ -1391,6 +1500,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/rodent-queens-eat-their-offspring/28764"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/rodent-queens-eat-their-offspring-scene-1.webp",
+    "alt": "A winged character crosses a road above a crowd.",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "image": "assets/work/rodent-queens-eat-their-offspring-scene-2.webp",
+    "alt": "A tiny winged figure hovers among dim yellow hexagons.",
+    "width": 640,
+    "height": 640
    }
   ]
  },
@@ -1410,7 +1533,7 @@
   "role": "Game creator",
   "description": "A music game about a mother and her daughter.",
   "image": "assets/work/bottle-rockets.webp",
-  "alt": "A little astronaut hangs above a planet.",
+  "alt": "An astronaut floats beside a space station high above Earth.",
   "links": [
    {
     "label": "itch.io",
@@ -1419,6 +1542,15 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/bottle-rockets/28448"
+   }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/bottle-rockets-still-1.webp",
+    "alt": "An astronaut tumbles past an orange window with Earth beyond it.",
+    "width": 640,
+    "height": 640
    }
   ]
  },
@@ -1437,7 +1569,7 @@
   "role": "Game creator",
   "description": "An outdoor game for 8 to 14 players, a few pool noodles, socks and hula hoops.",
   "image": "assets/work/kill-the-kraken.webp",
-  "alt": "Kill the Kraken! · project artwork",
+  "alt": "A red kraken curls around the title on a white banner.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1461,7 +1593,7 @@
   "role": "Co-creator",
   "description": "A game for my mom for Mother’s Day.",
   "image": "assets/work/mothers-day.webp",
-  "alt": "",
+  "alt": "Two faces stare out of the dark above a question about Mother’s Day.",
   "links": [
    {
     "label": "itch.io",
@@ -1470,6 +1602,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/mother-s-day/26517"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/mothers-day-scene-1.webp",
+    "alt": "Two children stand in the rain between a pair of outlined faces.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -1490,7 +1630,7 @@
   "role": "Game creator",
   "description": "A playable adaptation of Ray Bradbury’s “The Veldt.”",
   "image": "assets/work/the-world-the-children-made.webp",
-  "alt": "A small child stands beneath acacia trees.",
+  "alt": "A child stands among acacia trees at sunset.",
   "links": [
    {
     "label": "itch.io",
@@ -1499,6 +1639,21 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/the-world-the-children-made/25914"
+   }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/the-world-the-children-made-scene-1.webp",
+    "alt": "A family gathers in front of a pink doorway.",
+    "width": 640,
+    "height": 640
+   },
+   {
+    "image": "assets/work/the-world-the-children-made-scene-2.webp",
+    "alt": "A child swims past underwater ruins.",
+    "width": 640,
+    "height": 640
    }
   ]
  },
@@ -1519,7 +1674,7 @@
   "role": "Co-creator",
   "description": "I made this for a jam with the theme “Under the surface.” How much meaning can we find in nonsense?",
   "image": "assets/work/murder-clown.webp",
-  "alt": "A red-nosed clown holds a carnival mallet.",
+  "alt": "A clown carries a mallet between two grinning faces.",
   "links": [
    {
     "label": "itch.io",
@@ -1528,6 +1683,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/CLOWN/25849"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/murder-clown-scene-1.webp",
+    "alt": "A clown carrying a mallet strides past an ice cream sundae.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -1551,7 +1714,7 @@
   "role": "",
   "description": "Nine small games, collected as x.",
   "image": "assets/work/x.webp",
-  "alt": "x · project artwork",
+  "alt": "Nine tiles show the same figure in different colors.",
   "links": []
  },
  {
@@ -1570,7 +1733,7 @@
   "role": "Game creator",
   "description": "A two-player variation on Flappy Bird, made for Flappy Jam.",
   "image": "assets/work/hover-cube.webp",
-  "alt": "A white cube hangs between gray pillars.",
+  "alt": "A white cube tilts between gray pillars.",
   "links": [
    {
     "label": "itch.io",
@@ -1579,6 +1742,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/hover-cube/22681"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/hover-cube-still-1.webp",
+    "alt": "A red cube moves between magenta pillars.",
+    "width": 720,
+    "height": 270
    }
   ]
  },
@@ -1616,7 +1787,7 @@
   "role": "Game creator",
   "description": "Snot Boy has ten minutes to find four mystical pig heads before the nasal spiders arrive.",
   "image": "assets/work/snot-city.webp",
-  "alt": "",
+  "alt": "Snot Lad stands on a forest trail as a ten-minute timer ticks down.",
   "links": [
    {
     "label": "itch.io",
@@ -1625,6 +1796,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/snot-city/21327"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/snot-city-scene-2.webp",
+    "alt": "A giant pig’s head fills the path beneath a countdown timer.",
+    "width": 840,
+    "height": 480
+   },
+   {
+    "image": "assets/work/snot-city-scene-1.webp",
+    "alt": "A pig gives instructions as Snot Lad follows a forest path.",
+    "width": 840,
+    "height": 480
    }
   ]
  },
@@ -1644,7 +1829,7 @@
   "role": "Co-creator",
   "description": "A golf game that worries about the course.",
   "image": "assets/work/envirogolf.webp",
-  "alt": "A golfer faces a long green fairway with a row of pine trees.",
+  "alt": "A golfer faces a line of trees, 250 yards from the hole.",
   "links": [
    {
     "label": "itch.io",
@@ -1657,6 +1842,15 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/envirogolf/21265"
+   }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/envirogolf-scene-1.webp",
+    "alt": "A squirrel appears beside a message about the missing forest animals.",
+    "width": 640,
+    "height": 479
    }
   ]
  },
@@ -1675,7 +1869,7 @@
   "role": "Co-creator",
   "description": "The bomb has dropped. You’re an unblinking man of steel with a gun.",
   "image": "assets/work/ussr.webp",
-  "alt": "A face split into red and blue halves.",
+  "alt": "Red and blue letters spell out the title over a soldier’s face.",
   "links": [
    {
     "label": "itch.io",
@@ -1684,6 +1878,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/us-sr/14741"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/ussr-scene-1.webp",
+    "alt": "A soldier in a green helmet stands beside a troop carrier.",
+    "width": 640,
+    "height": 550
    }
   ]
  },
@@ -1702,7 +1904,7 @@
   "role": "Game creator",
   "description": "Help Forest, the alligator man, run. An endless runner crossed with an idle game.",
   "image": "assets/work/runner.webp",
-  "alt": "An alligator jogs past apartment buildings.",
+  "alt": "A runner with an alligator head passes a row of apartment buildings.",
   "links": [
    {
     "label": "itch.io",
@@ -1711,6 +1913,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/RUNNER/19880"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/runner-scene-1.webp",
+    "alt": "A tiny runner passes purple towers on a city street.",
+    "width": 640,
+    "height": 480
+   },
+   {
+    "image": "assets/work/runner-scene-2.webp",
+    "alt": "Two alligators wish the player luck on level one.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -1741,6 +1957,20 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/zestboi-ice-racing/20213"
    }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/zestboi-ice-racing-scene-1.webp",
+    "alt": "A driver poses beside a red car on the character selection screen.",
+    "width": 640,
+    "height": 480
+   },
+   {
+    "image": "assets/work/zestboi-ice-racing-scene-2.webp",
+    "alt": "An orange car slides off an icy road into the snow.",
+    "width": 640,
+    "height": 480
+   }
   ]
  },
  {
@@ -1758,11 +1988,19 @@
   "role": "Design and programming",
   "description": "A short story with pencil drawings and an interactive soundtrack.",
   "image": "assets/work/childrens-day.webp",
-  "alt": "Figures in a pencil drawing of a village.",
+  "alt": "Children stand on a hand-drawn village street.",
   "links": [
    {
     "label": "itch.io",
     "url": "https://just404it.itch.io/childrens-day"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/childrens-day-scene-1.webp",
+    "alt": "Past a row of houses, a distant figure towers over the rooftops.",
+    "width": 1000,
+    "height": 600
    }
   ]
  },
@@ -1807,7 +2045,7 @@
   "role": "Game creator",
   "description": "Two people can finish the game and have entirely different reasons to be offended.",
   "image": "assets/work/be-offended-by-this.webp",
-  "alt": "be offended by this · project artwork",
+  "alt": "Small red and green squares float between blue bars.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1854,7 +2092,7 @@
   "role": "Co-creator",
   "description": "The mole people must pay. Press any key.",
   "image": "assets/work/the-mole-people-must-pay.webp",
-  "alt": "A small creature peers out from the dark.",
+  "alt": "A pale creature with dark eyes looks out from a tunnel.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1879,7 +2117,7 @@
   "role": "Co-creator",
   "description": "A game about surveillance, made with my brother.",
   "image": "assets/work/three-blind.webp",
-  "alt": "3 Blind Mice: A Remediation Game for Improper Children · project artwork",
+  "alt": "Three mice sit beneath a triangle, a square and a circle.",
   "links": [
    {
     "label": "itch.io",
@@ -1892,6 +2130,15 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/3-blind-mice-a-remediation-game-for-improper-children/15502"
+   }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/3-blind-mice-a-remediation-game-for-improper-children-still-2.webp",
+    "alt": "A giant pie floats above the three mice.",
+    "width": 1920,
+    "height": 1080
    }
   ]
  },
@@ -1911,7 +2158,7 @@
   "role": "Game creator",
   "description": "A set of drinking-game rules to use with FTL. Version 1.2.",
   "image": "assets/work/ftl-drinking-game.webp",
-  "alt": "FTL Drinking Game · project artwork",
+  "alt": "A page of drinking-game rules for FTL.",
   "links": []
  },
  {
@@ -1929,7 +2176,7 @@
   "role": "Co-creator",
   "description": "Now you can be a teapot.",
   "image": "assets/work/im-a-little-teapot.webp",
-  "alt": "I’m a Little Teapot · project artwork",
+  "alt": "A floral teapot with a wide-open mouth pours tea.",
   "links": [
    {
     "label": "Game Jolt",
@@ -1952,7 +2199,21 @@
   "description": "Shake the phone harder and harder as Poe’s narrator loses his grip.",
   "image": "assets/work/poes-tell-tale-heartthe-game.webp",
   "alt": "The Tell-Tale Heart title between a blue eye and a red anatomical heart.",
-  "links": []
+  "links": [],
+  "stills": [
+   {
+    "image": "assets/work/poes-tell-tale-heartthe-game-still-1.webp",
+    "alt": "A narrow beam illuminates the hands of a clock.",
+    "width": 1024,
+    "height": 768
+   },
+   {
+    "image": "assets/work/poes-tell-tale-heartthe-game-still-2.webp",
+    "alt": "A close-up of an old man’s blue eye on the title screen.",
+    "width": 1024,
+    "height": 768
+   }
+  ]
  },
  {
   "slug": "the-old-man-and-the-lake",
@@ -1995,7 +2256,7 @@
   "role": "Game creator",
   "description": "Two versions of the same game. One uses drawings and the other uses images found online.",
   "image": "assets/work/lotmite.webp",
-  "alt": "A pixel spacecraft flies through a field of asteroids.",
+  "alt": "A spacecraft flies through a field of asteroids.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2037,7 +2298,7 @@
   "role": "Co-creator",
   "description": "A vegetable love story made for Ludum Dare 26.",
   "image": "assets/work/potato-or-big-minta-bronson-a-vegetable-love-story.webp",
-  "alt": "",
+  "alt": "A pink face with mismatched eyes raises both hands as potatoes fall.",
   "links": [
    {
     "label": "itch.io",
@@ -2046,6 +2307,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/potato-or-big-minta-bronson-a-vegetable-love-story/14256"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/potato-or-big-minta-bronson-a-vegetable-love-story-scene-1.webp",
+    "alt": "A hand-drawn title in pink on a blue background.",
+    "width": 640,
+    "height": 480
+   },
+   {
+    "image": "assets/work/potato-or-big-minta-bronson-a-vegetable-love-story-scene-2.webp",
+    "alt": "Potatoes tumble across a yellow screen.",
+    "width": 640,
+    "height": 480
    }
   ]
  },
@@ -2064,7 +2339,7 @@
   "role": "“Designer and Odd tasks”",
   "description": "Two players share a screen. Work together to escape whatever’s behind you.",
   "image": "assets/work/90-degrees.webp",
-  "alt": "90 Degrees · project artwork",
+  "alt": "A white square sits on a path between rows of trees.",
   "links": []
  },
  {
@@ -2084,7 +2359,7 @@
   "role": "Game creator",
   "description": "A wordless adaptation of Ambrose Bierce’s short story.",
   "image": "assets/work/an-occurrence-at-owl-creek-bridge.webp",
-  "alt": "A tiny figure in a blue river between two green banks.",
+  "alt": "A small figure floats down a river past dark evergreens.",
   "links": [
    {
     "label": "itch.io",
@@ -2098,7 +2373,8 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/OwlCreek/12345"
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "baileys-game",
@@ -2141,7 +2417,7 @@
   "role": "Game creator",
   "description": "A platformer drawn in MS Paint. Contains flashing images.",
   "image": "assets/work/joegame.webp",
-  "alt": "JoeGame · project artwork",
+  "alt": "A crab with a human face stands on a bright pink platform.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2175,6 +2451,21 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/the-duck-game/12341"
    }
+  ],
+  "canonical": true,
+  "stills": [
+   {
+    "image": "assets/work/the-duck-game-scene-1.webp",
+    "alt": "A person spots a white duck inside an open wardrobe.",
+    "width": 1024,
+    "height": 768
+   },
+   {
+    "image": "assets/work/the-duck-game-scene-2.webp",
+    "alt": "Ducks surround a figure on a floating pink platform.",
+    "width": 1593,
+    "height": 823
+   }
   ]
  },
  {
@@ -2194,7 +2485,7 @@
   "role": "Co-creator",
   "description": "Lick as many cats as possible. Made for Ludum Dare 25.",
   "image": "assets/work/cat-licker.webp",
-  "alt": "A pixel character holds a green cat up to his tongue.",
+  "alt": "A cartoon character holds a green cat up to his tongue.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2218,13 +2509,14 @@
   "role": "Game creator",
   "description": "A short sidescroller about the uneasy relationship between the player, the characters and their goals.",
   "image": "assets/work/darkwhite.webp",
-  "alt": "",
+  "alt": "A black-and-white cave scene with the warning “Remember: don’t trust your eyes alone.”",
   "links": [
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/darkwhite/14383"
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "dont-kill-the-cow",
@@ -2271,7 +2563,8 @@
     "width": 640,
     "height": 380
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "metafiction-in-videogames",
@@ -2288,13 +2581,14 @@
   "role": "Game creator",
   "description": "A playable demonstration of the four types of metafiction I wrote about in my essay.",
   "image": "assets/work/metafiction-in-videogames.webp",
-  "alt": "Metafiction in Videogames · project artwork",
+  "alt": "The Metafiction in Videogames title above a green pixel character.",
   "links": [
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/metafictiongame-old-2012-game/35348"
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "landers",
@@ -2312,7 +2606,7 @@
   "role": "Game creator",
   "description": "What does a space invasion look like from the invader’s side?",
   "image": "assets/work/landers.webp",
-  "alt": "",
+  "alt": "A formation of tiny spaceships beside the words Boot camp.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2354,7 +2648,8 @@
     "width": 1473,
     "height": 1071
    }
-  ]
+  ],
+  "canonical": true
  },
  {
   "slug": "step-right-up",
@@ -2367,6 +2662,7 @@
   "description": "Roll the trackball, try the midway games and ask the fortune teller what’s next.",
   "image": "",
   "alt": "",
-  "links": []
+  "links": [],
+  "canonical": true
  }
 ]

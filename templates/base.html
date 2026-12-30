@@ -46,7 +46,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 {% else %}
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="{% if view == 'game' %}noindex, nofollow, noarchive, noimageindex{% else %}noindex,follow{% endif %}">
 {% endif %}
 <link rel="icon" type="image/png" href="{{ base }}assets/brand/favicon.png">
 <link rel="icon" type="image/svg+xml" href="{{ base }}assets/brand/favicon.svg">

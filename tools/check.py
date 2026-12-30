@@ -47,9 +47,12 @@ def main():
     projects = json.loads((ROOT / "data/portfolio.json").read_text("utf-8"))
     urls = {"index.html": SITE, "archive/index.html": SITE + "archive/",
             "featured/index.html": SITE + "featured/"}
+    archive_pages = set()
     for record in projects:
         path = "games/" + record["slug"] + "/"
-        urls[path + "index.html"] = PRIMARY + path
+        archive_pages.add(path + "index.html")
+        if record.get("canonical") is True:
+            urls[path + "index.html"] = PRIMARY + path
     paths = [ROOT / "404.html", ROOT / "index.html", ROOT / "archive/index.html", ROOT / "featured/index.html",
              *(ROOT / "games").glob("*/index.html")]
     pages = {path.relative_to(ROOT).as_posix(): Page(path) for path in paths}
@@ -82,7 +85,7 @@ def main():
                 page.errors.append("missing file " + dest)
             elif dest in pages and uri.fragment and uri.fragment not in pages[dest].ids:
                 page.errors.append("missing fragment " + target)
-            elif dest in pages and pages[dest].hidden and dest != ref:
+            elif dest in pages and pages[dest].hidden and dest not in archive_pages and dest != ref:
                 page.errors.append("inactive target " + dest)
         errors.extend(f"{ref}: {err}" for err in page.errors)
 

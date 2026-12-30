@@ -54,3 +54,5 @@ a.filetab:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
 .game-stills a{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#060608;border-radius:12px;overflow:hidden}
 .game-stills img{display:block;object-fit:contain;width:100%;height:100%}
 @media(max-width:560px){.game-stills{grid-template-columns:1fr}.game-stills a{aspect-ratio:auto}.game-stills img{height:auto}}
+.game-stills a:only-child{grid-column:1/-1;justify-self:center;width:auto;max-width:100%;aspect-ratio:auto}
+.game-stills a:only-child img{width:auto;height:auto;max-width:100%;max-height:min(68vh,575px)}

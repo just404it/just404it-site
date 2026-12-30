@@ -100,7 +100,8 @@ def main() -> None:
         series = archive if game['number'] else featured
         nxt = series[(series.index(game) + 1) % len(series)] if game in series else featured[0]
         render('game', game['path'], game['title'] + ' · James Earl Cox III',
-               game['description'], canonical=game['origin'], game=game, next_game=nxt)
+               game['description'], canonical=game['origin'], public=game.get('canonical') is True,
+               game=game, next_game=nxt)
 
     # Some older bookmarks no longer have a public entry. Preserve their URLs.
     for folder in (ROOT / 'games').iterdir():
