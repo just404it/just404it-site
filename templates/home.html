@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block head %}
+<link rel="stylesheet" href="{{ base }}assets/featured.css">
 <link rel="preload" as="image" href="{{ featured[0].image }}">
 <script type="application/ld+json">
 {
@@ -28,7 +29,7 @@
     </div>
   </div>
   <section class="shelf" aria-label="Featured games" aria-roledescription="carousel">
-    <div class="filetab"><span class="eyebrow">Featured games</span></div>
+    <a class="filetab" href="featured/"><span class="eyebrow">Featured games</span>{{ icon('right',13) }}</a>
     <div class="folio">
       <div id="slides" aria-live="polite" aria-atomic="false">
       {% for p in featured %}
@@ -81,7 +82,7 @@
       <div class="project-body">
         <p class="eyebrow">Game #61 · 2014</p>
         <h3><a href="games/temporality/">Temporality</a></h3>
-        <p>I made a music video(game) about the First World War. Run it backwards and the bullets fly back where they came from. The dead get up.</p>
+        <p>The soldier running beside you gets shot. You can rewind and run with him a little longer.</p>
         <a class="textlink project-link" href="https://just404it.itch.io/temporality">Play on itch.io {{ icon('up',16) }}</a>
       </div>
     </article>
@@ -90,7 +91,7 @@
     <div class="collection-text">
       <p class="eyebrow">2012 to 2017</p>
       <h3>100 Games<br>in 5 Years</h3>
-      <p>For game #80, we wrote a zine with ten games you can play with business cards. I counted it as one.</p>
+      <p>Game #80 is a little book of games you can play with a stack of business cards.</p>
       <a class="primary" href="archive/">Browse the archive {{ icon('right',18) }}</a>
     </div>
     <div class="mosaic" aria-hidden="true">

@@ -3,6 +3,7 @@
 > Game designer, writer and co-founder of Seemingly Pointless.
 
 ## Work
+- [Featured games](https://just404it.github.io/just404it-site/featured/)
 - [Portfolio](https://www.just404it.com/): Games, film, writing and research.
 - [Credits](https://www.just404it.com/credits/): Roles, studios and interactive projects.
 - [100 Games in 5 Years](https://just404it.github.io/just404it-site/archive/): The 2012–2017 project. Some entries cover more than one game.

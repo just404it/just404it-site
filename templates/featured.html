@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block head %}<link rel="stylesheet" href="{{ base }}assets/featured.css">{% endblock %}
+{% block content %}
+<section class="frame gallery" aria-labelledby="featured-title">
+  <div class="gallery-head">
+    <h1 id="featured-title">Featured games</h1>
+    <nav class="actions" aria-label="Featured games">
+      <a class="textlink" href="{{ base }}archive/">100 Games in 5 Years {{ icon('right',17) }}</a>
+      <a class="textlink" href="{{ base }}">Home {{ icon('right',17) }}</a>
+    </nav>
+  </div>
+  <ul class="gallery-grid">
+  {% for p in featured %}
+    <li>
+      <a class="gallery-card" data-game="{{ p.slug }}" href="{{ base }}{{ p.path }}">
+        <span class="gallery-art"><img width="720" height="405" src="{{ base }}{{ p.image }}" alt=""{% if not loop.first %} loading="lazy"{% endif %}></span>
+        <span class="gallery-name">{{ p.title }}</span>
+        <span class="gallery-meta">{% if p.slug=='you-must-be-18-or-older-to-enter' %}For adults{% else %}{{ p.type }}{% endif %} · {{ p.role|replace('Game creator','Creator') }}</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}

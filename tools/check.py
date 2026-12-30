@@ -45,11 +45,12 @@ class Page(HTMLParser):
 
 def main():
     projects = json.loads((ROOT / "data/portfolio.json").read_text("utf-8"))
-    urls = {"index.html": SITE, "archive/index.html": SITE + "archive/"}
+    urls = {"index.html": SITE, "archive/index.html": SITE + "archive/",
+            "featured/index.html": SITE + "featured/"}
     for record in projects:
         path = "games/" + record["slug"] + "/"
         urls[path + "index.html"] = PRIMARY + path
-    paths = [ROOT / "404.html", ROOT / "index.html", ROOT / "archive/index.html",
+    paths = [ROOT / "404.html", ROOT / "index.html", ROOT / "archive/index.html", ROOT / "featured/index.html",
              *(ROOT / "games").glob("*/index.html")]
     pages = {path.relative_to(ROOT).as_posix(): Page(path) for path in paths}
     errors = [f"Missing {item}" for item in urls.keys() - pages.keys()]

@@ -89,6 +89,9 @@ def main() -> None:
            'Play my games, explore audience-driven stories and browse 100 Games in 5 Years.',
            featured=featured, archive=archive, projects=projects)
 
+    render('featured', 'featured/', 'Featured games · James Earl Cox III',
+           'Explore eCheese Zone, Temporality, Bundle Kitt, Don’t Kill the Cow and You Must Be 18 or Older to Enter.', featured=featured)
+
     render('archive', 'archive/', '100 Games in 5 Years · James Earl Cox III',
            'Browse my five-year game project by title, number, year or format.',
            archive=archive, years=sorted({item['year'] for item in archive}, reverse=True))
