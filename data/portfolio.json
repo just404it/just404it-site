@@ -74,6 +74,20 @@
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/SnailTemple/260580"
    }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/snail-forest.webp",
+    "alt": "A stone path runs between the trees.",
+    "width": 1014,
+    "height": 765
+   },
+   {
+    "image": "assets/work/snail-temple.webp",
+    "alt": "The path leads to a dark doorway in a pink temple.",
+    "width": 1023,
+    "height": 765
+   }
   ]
  },
  {
@@ -121,6 +135,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/partbabee/259914"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/party-green.webp",
+    "alt": "A guest refuses to leave the green room.",
+    "width": 860,
+    "height": 641
+   },
+   {
+    "image": "assets/work/party-yellow.webp",
+    "alt": "The pink partygoer crosses a yellow room.",
+    "width": 860,
+    "height": 643
    }
   ]
  },
@@ -1883,7 +1911,13 @@
   "stills": [
    {
     "image": "assets/work/ussr-scene-1.webp",
-    "alt": "A soldier in a green helmet stands beside a troop carrier.",
+    "alt": "Green soldiers run beside a purple troop carrier.",
+    "width": 640,
+    "height": 550
+   },
+   {
+    "image": "assets/work/ussr-scene-2.webp",
+    "alt": "Red soldiers charge down the street past a burning tower.",
     "width": 640,
     "height": 550
    }
