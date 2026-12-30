@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% block head %}{% if game.stills is defined %}<link rel="stylesheet" href="{{ base }}assets/featured.css">{% endif %}{% endblock %}
 {% block content %}
 <section class="frame single" aria-labelledby="game-title">
   <a class="crumb" href="{{ base }}{% if game.number %}archive/#n{{ game.number }}{% else %}#credits{% endif %}">
@@ -33,6 +34,13 @@
       <div class="game-art typemark" aria-hidden="true">{{ game.display }}</div>
     {% endif %}
   </div>
+  {% if game.stills is defined %}
+  <div class="game-stills">
+    {% for shot in game.stills %}
+    <a href="{{ base }}{{ shot.image }}" aria-label="View screenshot. {{ shot.alt }}"><img loading="lazy" width="{{ shot.width }}" height="{{ shot.height }}" src="{{ base }}{{ shot.image }}" alt="{{ shot.alt }}"></a>
+    {% endfor %}
+  </div>
+  {% endif %}
   <nav class="game-links" aria-label="More about the work">
     {% if game.links or game.slug=='step-right-up' %}<a class="textlink" href="{{ game.origin }}">Project notes {{ icon('up',17) }}</a>
     {% else %}<a class="textlink" href="{{ home }}games/">More games {{ icon('up',17) }}</a>{% endif %}

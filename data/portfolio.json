@@ -17,7 +17,7 @@
   "role": "Game creator",
   "description": "A very cold kitten takes a walk in a blanket. Game 100 of 100.",
   "image": "assets/work/bundle-kitt.webp",
-  "alt": "A pink cat peeks out of a window over bright flowers.",
+  "alt": "A pink kitten pokes out of a blanket beneath the Bundle Kitt title.",
   "links": [
    {
     "label": "itch.io",
@@ -30,6 +30,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/bundlekitt/260812"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/bundle-window.webp",
+    "alt": "A pink cat peeks out of a window over bright flowers.",
+    "width": 1439,
+    "height": 1077
+   },
+   {
+    "image": "assets/work/bundle-rain.webp",
+    "alt": "The cat waits behind a rain-streaked window.",
+    "width": 980,
+    "height": 733
    }
   ]
  },
@@ -1027,6 +1041,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/temporality/35579"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/memory.webp",
+    "alt": "A green child running through a forest.",
+    "width": 980,
+    "height": 551
+   },
+   {
+    "image": "assets/work/march.webp",
+    "alt": "A figure in ochre in a field of obstacles.",
+    "width": 980,
+    "height": 551
    }
   ]
  },
@@ -2215,7 +2243,7 @@
   "role": "Game creator",
   "description": "One instruction. One cow.",
   "image": "assets/work/dont-kill-the-cow.webp",
-  "alt": "A pixel figure stands between a red barn and a cornfield.",
+  "alt": "A cow stands in a barn under the words “Space to Kill The Cow”.",
   "links": [
    {
     "label": "itch.io",
@@ -2228,6 +2256,20 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/DKTC/12340"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/dont-kill-the-cow-scene-1.webp",
+    "alt": "Two people in a kitchen. One says “I’m hungry.”",
+    "width": 640,
+    "height": 380
+   },
+   {
+    "image": "assets/work/dont-kill-the-cow-scene-2.webp",
+    "alt": "A figure stands outside a red barn beside a field.",
+    "width": 640,
+    "height": 380
    }
   ]
  },
@@ -2288,7 +2330,7 @@
   "role": "Co-creator",
   "description": "We put a one-hour punishment timer in our escape room. You’ll have time to think about what you did.",
   "image": "assets/work/echeese-zone.webp",
-  "alt": "A tiny wedge of cheese moves through a bright orange mouth.",
+  "alt": "Cliffy Cheese rides a skateboard beneath the eCheese Zone logo.",
   "links": [
    {
     "label": "Steam",
@@ -2297,6 +2339,20 @@
    {
     "label": "itch.io",
     "url": "https://seeminglypointless.itch.io/echeesezone"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/echeese-desktop.webp",
+    "alt": "Cliffy Cheese shares a desktop with a jumble of folders and shortcuts.",
+    "width": 1909,
+    "height": 1079
+   },
+   {
+    "image": "assets/work/echeese-countdown.webp",
+    "alt": "The eCheese Zone loading screen has 59 minutes and 54 seconds left.",
+    "width": 1473,
+    "height": 1071
    }
   ]
  },
