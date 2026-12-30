@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="frame single" aria-labelledby="game-title">
+  <a class="crumb" href="{{ base }}{% if game.number %}archive/#n{{ game.number }}{% else %}#credits{% endif %}">
+    {{ icon('left',18) }} {{ '100 Games in 5 Years' if game.number else 'Credits & press' }}
+  </a>
+  <div class="single-layout">
+    <div class="synopsis">
+      <p class="eyebrow role">{% if game.number %}No. {{ game.display }}{% else %}{{ game.type }}{% endif %}{% if game.year %} · {{ game.year }}{% endif %}</p>
+      <h1 id="game-title" class="{% if game.title|length > 33 %}long{% endif %}">{{ game.title }}</h1>
+      <p class="statement">{{ game.description }}</p>
+      {% if game.role %}<p class="contribution"><span>My role</span>{{ game.role }}</p>{% endif %}
+      <div class="actions">
+      {% for link in game.links %}
+        <a class="{{ 'primary' if loop.first else 'textlink' }}" href="{{ link.url }}">{{ link.label }} {{ icon('up',16) }}</a>
+      {% endfor %}
+      {% if game.slug=='step-right-up' %}<a class="primary" href="https://www.wonderville.nyc/games">Wonderville {{ icon('up',16) }}</a>{% endif %}
+      {% if not game.links and game.slug!='step-right-up' %}<a class="primary" href="{{ game.origin }}">Project notes {{ icon('up',16) }}</a>{% endif %}
+      </div>
+    </div>
+    {% if game.image %}
+    <figure class="game-art">
+      <img width="900" height="560" fetchpriority="high" src="{{ base }}{{ game.image }}" alt="{{ game.alt }}">
+    </figure>
+    {% elif game.slug=='step-right-up' %}
+    <aside class="clippings" aria-label="Step Right Up coverage">
+      <h2>Press &amp; events</h2>
+      <a href="https://super.magfest.org/activities-gaming-indie-games-indie-arcade-2027-showcase/"><span>Super MAGFest Indie Arcade<small>Selected for January 2027</small></span>{{ icon('up') }}</a>
+      <a href="https://www.killscreen.com/wondervilles-new-cabinet-step-right-up-crosses-a-zoltar-machine-with-vector-graphics/"><span>Inside the cabinet<small>Kill Screen · August 2026</small></span>{{ icon('up') }}</a>
+      <a href="https://www.wonderville.nyc/events/777-birthday"><span>Cabinet debut in Brooklyn<small>Wonderville · June 2026</small></span>{{ icon('up') }}</a>
+    </aside>
+    {% else %}
+      <div class="game-art typemark" aria-hidden="true">{{ game.display }}</div>
+    {% endif %}
+  </div>
+  <nav class="game-links" aria-label="More about the work">
+    {% if game.links or game.slug=='step-right-up' %}<a class="textlink" href="{{ game.origin }}">Project notes {{ icon('up',17) }}</a>
+    {% else %}<a class="textlink" href="{{ home }}games/">More games {{ icon('up',17) }}</a>{% endif %}
+    <a class="textlink" href="{{ base }}{{ next_game.path }}"><span>Next game</span>{{ next_game.title }} {{ icon('right',18) }}</a>
+  </nav>
+</section>
+{% endblock %}

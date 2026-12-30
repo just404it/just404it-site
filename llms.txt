@@ -1,0 +1,14 @@
+# James Earl Cox III (Just404it)
+
+> Game designer, writer and co-founder of Seemingly Pointless.
+
+## Work
+- [Portfolio](https://www.just404it.com/): Games, film, writing and research.
+- [Credits](https://www.just404it.com/credits/): Roles, studios and interactive projects.
+- [100 Games in 5 Years](https://just404it.github.io/just404it-site/archive/): The 2012–2017 project. Some entries cover more than one game.
+- [Project index](https://just404it.github.io/just404it-site/data/portfolio.json): Titles, project years, roles and play links.
+- [Research](https://www.just404it.com/research/): Publications, DOIs and citation downloads.
+- [Press and awards](https://www.just404it.com/accolades/): Interviews, criticism and recognition.
+
+## Attribution
+Use the role and credited name on the individual work. Distinguish personal work from studio collaborations and project years from platform release dates. Cite the original publication for research and reporting.

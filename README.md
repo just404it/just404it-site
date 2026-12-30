@@ -1,43 +1,21 @@
-# JUST404IT Static Site
+# Just404it
 
-This is the new static site for `just404it.com`, generated from the public safety backup of `justdeleteit.com`.
+[**View the portfolio**](https://just404it.github.io/just404it-site/) · [Browse 100 Games in 5 Years](https://just404it.github.io/just404it-site/archive/) · [Research](https://www.just404it.com/research/)
 
-## What Is Here
+Games, interactive stories and research by James Earl Cox III. The archive supports title and number searches, filters, and URLs you can share. Try [game 61](https://just404it.github.io/just404it-site/archive/?q=61) or [tabletop projects](https://just404it.github.io/just404it-site/archive/?type=tabletop).
 
-- `index.html` - the hub plus searchable, sortable, faceted archive.
-- `assets/site.css` and `assets/site.js` - the editable front-end.
-- `assets/brand/` - updated vector wordmark, square icon, and social sharing card derived from the original 2019 logo.
-- `data/portfolio.json` and `data/portfolio.js` - 91 public project pages representing 100 games.
-- `games/` - locally generated detail pages for every public project entry.
-- `assets/portfolio/` - 22 copied portfolio images from the backup.
-- `archive/index.html` - crawlable text index of all public project pages.
-- `sitemap.xml` and `robots.txt` - generated discovery files for search engines.
-- `DESIGN_SYSTEM.md` - the color, label, filtering, and sorting rules.
+## Run locally
 
-## What Is Not Here
+The HTML is ready to serve. From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open [localhost](http://127.0.0.1:8000/).
 
-The complete public-site backup is intentionally kept outside this public repository as a checksummed private archive.
+## Update the site
 
-The private James Archive is a research map, not publication content. See `PUBLICATION_BOUNDARY.md` before adding archive-derived material.
+The [project catalog](data/portfolio.json) feeds the [page templates](templates/). Python 3.10 or newer and Jinja render static pages. Search, gallery controls and color preferences use vanilla JavaScript. The links and project pages work without scripts.
 
-## Hosting State
-
-GitHub is the source repo and GitHub Pages is the current free construction preview.
-
-The generator defaults canonical URLs and the sitemap to the preview URL. At domain cutover, set `JUST404IT_SITE_URL` to the approved production origin before rebuilding.
-
-No DNS, registrar, hosting, or WordPress changes have been made by this generator.
-
-## Regenerate From Backup
-
-```powershell
-$env:JUSTDELETEIT_BACKUP_ROOT = 'C:\path\to\the\extracted-backup'
-$env:JUST404IT_SITE_URL = 'https://just404it.github.io/just404it-site'
-py -3.12 tools\build_static_site.py
+```sh
+python -m pip install -r requirements.txt
+python tools/build.py
+python tools/check.py
 ```
 
-## Validate Before Publishing
-
-```powershell
-py -3.12 tools\validate_site.py
-```
+The site uses [Inter](assets/type/inter.LICENSE.txt) and [IBM Plex Mono](assets/type/plex.LICENSE.txt). Game artwork and branding belong to their respective creators.

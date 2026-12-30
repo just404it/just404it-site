@@ -1,0 +1,31 @@
+<svg class="art" aria-hidden="true" viewBox="0 0 720 370" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#2b2064"/><stop offset=".48" stop-color="#b95989"/><stop offset=".9" stop-color="#ffc18b"/></linearGradient>
+    <linearGradient id="halo" x2="0" y2="1"><stop stop-color="#fff5b5"/><stop offset="1" stop-color="#fc9760"/></linearGradient>
+    <path id="pine" d="M0 0l-7 24h4l-9 18h5l-10 20h34L7 42h5L3 24h4Z"/>
+    <pattern width="12" height="4" patternUnits="userSpaceOnUse" id="raster"><path d="M0 .5h12" stroke="#201433" stroke-width="1" opacity=".12"/></pattern>
+    <path id="star" d="M-1-7h2v6h5v2H1v6h-2V1h-5v-2h5Z"/>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h720v370H0z"/>
+  <g fill="#fff2c9">
+    <use href="#star" x="94" y="86"/><use href="#star" x="517" y="105"/><use href="#star" x="280" y="116"/><use href="#star" x="443" y="51"/>
+    {% for i in range(41) %}<rect x="{{ (i*139+25)%710 }}" y="{{ (i*i*43+30)%143 }}" width="{{ 1+i%3 }}" height="{{ 1+i%3 }}" opacity="{{ [0.4,0.6,0.8][i%3] }}"/>{% endfor %}
+  </g>
+  <circle cx="366" cy="186" r="104" fill="url(#halo)"/>
+  <path d="M70 158h196m-76 8h127m90 8h155m-63-8h144m-524 28h213m40 15h165" fill="none" stroke="#feaa91" stroke-width="4"/>
+  <path d="M0 221l91-74 48 36 43-20 85 49 28-10 50 24 78-38 21 9 57-38 36 6 61-32 122 40v197H0Z" fill="#ac567b"/>
+  <path d="M0 137l54 17 39 30 46 12 24 21 51 5 83 42 105-4 70-29 35-4 86-47 53-21 52-43 22 12v242H0Z" fill="#63396c"/>
+  <path d="M0 191l60 12 69 43 149 26 135 9 71-19 101-18 92-44 43-9v179H0Z" fill="#352455"/>
+  <path d="M0 130l158 125 105 23 100 15 133-12 62-21 96-77 66-15v202H0Z" fill="#1c1537"/>
+  <g fill="#1c1537">
+    {% for i in range(20) %}<use href="#pine" transform="translate({{ (i*971)%176 }} {{ 98+((i*971)%176)*0.72-(i*19)%62 }}) scale({{ 2.8-(i%5)*0.24 }})"/><use href="#pine" transform="translate({{ 720-(i*53)%178 }} {{ 130+((i*53)%178)*0.54-(i*17)%62 }}) scale({{ 2.7-(i%5)*0.23 }})"/>{% endfor %}
+  </g>
+  <path d="M285 370 365 311 221 258l161 49 137-64-111 68 62 59Z" fill="#ff927a"/>
+  <path d="M315 370 374 310l-116-38 123 35 96-43-81 50 30 56Z" fill="#ffdc99"/>
+  <g stroke="#271a3d" fill="#ffe6bd" stroke-width="4">
+    <path d="M254 278v-86m0 0-48 1-11-13 10-12 49 1ZM482 267v-84m0 0h46l11-12-11-12h-46"/>
+    <path d="M244 181h-34m6-6-6 6 6 6m275-16h34m-6 6 6-6-6-6" fill="none"/>
+  </g>
+  <path fill="#291736" d="M365 261h17v6h5v11h-5v5h7v7h5v16h-7v22h-9v-19h-5v19h-9v-22h-7v-16h4v-7h7v-5h-5v-11h2z"/>
+  <path d="M0 0h720v370H0z" fill="url(#raster)"/>
+</svg>

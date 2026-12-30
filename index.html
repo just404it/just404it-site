@@ -1,198 +1,367 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JUST404IT - James Earl Cox III</title>
-  <meta name="description" content="Games, films, writing, and experiments by James Earl Cox III, including the complete 100 Games in 5 Years archive.">
-  <meta name="theme-color" content="#0e0f0f">
-  <link rel="canonical" href="https://just404it.github.io/just404it-site/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="JUST404IT - James Earl Cox III">
-  <meta property="og:description" content="Games, films, writing, and experiments by James Earl Cox III, including the complete 100 Games in 5 Years archive.">
-  <meta property="og:url" content="https://just404it.github.io/just404it-site/">
-  <meta property="og:image" content="https://just404it.github.io/just404it-site/assets/brand/just404it-social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://just404it.github.io/just404it-site/#website", "url": "https://just404it.github.io/just404it-site/", "name": "JUST404IT", "description": "Games, films, writing, and experiments by James Earl Cox III, including the complete 100 Games in 5 Years archive.", "creator": {"@id": "https://just404it.github.io/just404it-site/#james-earl-cox-iii"}}, {"@type": "Person", "@id": "https://just404it.github.io/just404it-site/#james-earl-cox-iii", "name": "James Earl Cox III", "url": "https://just404it.github.io/just404it-site/"}]}</script>
-  <link rel="icon" type="image/svg+xml" href="assets/brand/just404it-icon.svg">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/brand/just404it-icon-512.png">
-  <link rel="stylesheet" href="assets/site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>James Earl Cox III — Games, writing &amp; creative technology</title>
+<meta name="description" content="Play my games, explore audience-driven stories and browse 100 Games in 5 Years.">
+<meta name="author" content="James Earl Cox III">
+<meta name="theme-color" content="#15121f">
+<link rel="canonical" href="https://just404it.github.io/just404it-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="just404it">
+<meta property="og:title" content="James Earl Cox III — Games, writing &amp; creative technology">
+<meta property="og:url" content="https://just404it.github.io/just404it-site/">
+<meta property="og:description" content="Play my games, explore audience-driven stories and browse 100 Games in 5 Years.">
+<meta property="og:image" content="https://just404it.github.io/just404it-site/assets/brand/just404it-social-card.png">
+<meta property="og:image:alt" content="Just404it — Not Real, Not Nothing">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/brand/just404it-icon-180.png">
+<link rel="preload" as="font" href="assets/type/inter.woff2" type="font/woff2" crossorigin>
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+<link rel="preload" as="image" href="assets/work/echeese-zone.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "James Earl Cox III",
+    "alternateName": "Just404it",
+    "jobTitle": "Game designer and writer",
+    "url": "https://www.just404it.com/",
+    "sameAs": ["https://github.com/just404it", "https://just404it.itch.io/", "https://www.imdb.com/name/nm7304659/"]
+  }
+}
+</script>
 </head>
-<body>
-  <header class="site-head">
-    <nav class="nav" aria-label="Primary">
-      <a class="mark" href="./" aria-label="JUST404IT home"><img src="assets/brand/just404it-wordmark.svg" alt="JUST404IT"></a>
-      <div class="nav-links">
-        <a href="#selected">Selected work</a>
-        <a href="#archive">100 Games</a>
-        <a href="#elsewhere">Elsewhere</a>
+<body class="home" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast frame">
+  <a class="brand" href="./" aria-label="Just404it home">
+  <img class="on-dark" width="42" height="42" src="assets/brand/just404it-icon-dark.svg" alt="">
+  <img class="on-light" width="42" height="42" src="assets/brand/just404it-icon.svg" alt="">
+  <img class="on-dark wordmark" width="123" height="26" src="assets/brand/just404it-wordmark-light.svg" alt="just404it">
+  <img class="on-light wordmark" width="123" height="26" src="assets/brand/just404it-wordmark.svg" alt="just404it">
+</a>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="archive/">100 Games</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/just404it">GitHub <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+  </nav>
+  <div class="controls">
+    <div class="appearance" hidden>
+      <button aria-expanded="false" aria-controls="themes" aria-label="Choose appearance" title="Appearance" class="round" id="appearance"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="4"/><path d="M12 1.8v2m0 16.4v2M1.8 12h2m16.4 0h2M4.8 4.8l1.4 1.4m11.6 11.6 1.4 1.4M4.8 19.2l1.4-1.4M17.8 6.2l1.4-1.4"/>
+</svg></button>
+      <div hidden id="themes" role="group" aria-label="Appearance">
+        <button type="button" data-pref="dark" aria-pressed="false"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/>
+</svg> Dark</button>
+        <button type="button" data-pref="light" aria-pressed="false"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="4"/><path d="M12 1.8v2m0 16.4v2M1.8 12h2m16.4 0h2M4.8 4.8l1.4 1.4m11.6 11.6 1.4 1.4M4.8 19.2l1.4-1.4M17.8 6.2l1.4-1.4"/>
+</svg> Light</button>
+        <button type="button" data-pref="system" aria-pressed="false"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3"/>
+</svg> System</button>
       </div>
-    </nav>
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow">James Earl Cox III</p>
-      <h1 id="hero-title">JUST404IT</h1>
-      <p class="lede">Games, films, writing, and experiments. Start with the work. The archive has the rest.</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#selected">Selected work</a>
-        <a class="button" href="#archive">Browse all 100</a>
-      </div>
-      <dl class="hero-stats" aria-label="Archive summary">
-        <div><dt>100</dt><dd>games</dd></div>
-        <div><dt>91</dt><dd>project pages</dd></div>
-        <div><dt>2012–2017</dt><dd>five-year run</dd></div>
-      </dl>
-    </section>
-  </header>
-
-  <main>
-    <section class="band featured" id="selected" aria-labelledby="featured-title">
-      <div class="section-heading">
-        <p class="eyebrow">Selected work</p>
-        <h2 id="featured-title">Six useful places to start.</h2>
-      </div>
-      <div class="feature-grid">
-
-        <a class="feature-card" href="games/bundle-kitt/">
-          <span class="feature-media"><span class="feature-series">Game 100/100</span><b aria-hidden="true">BK</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2017 · Game 100/100</span>
-            <strong>Bundle Kitt</strong>
-            <span>Enjoy Bundle Kitt; love Bundle Kitt. “Bundle Kitt… is an absolutely lovely little adventure that recalls Newgrounds-style Flash games in the best possible way.” – PCGamer</span>
-          </span>
-        </a>
-
-        <a class="feature-card" href="games/you-must-be-18-or-older-to-enter/">
-          <span class="feature-media"><span class="feature-series">Game 86/100</span><b aria-hidden="true">YM</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2015 · Game 86/100</span>
-            <strong>You Must be 18 or Older to Enter</strong>
-            <span>You’re alone at home, and you heard about this thing called porn at school. You Must be 18 or Older to Enter is the first digital game to be released through my brother’ and my studio Seemingly Pointless .</span>
-          </span>
-        </a>
-
-        <a class="feature-card" href="games/moloch-zero/">
-          <span class="feature-media"><span class="feature-series">Game 91/100</span><b aria-hidden="true">M(</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2016 · Game 91/100</span>
-            <strong>MOLOCH (Zero)</strong>
-            <span>Welcome to MOLOCH (Zero), the official interview simulation for MOLOCH Corporation. If you are reading this, you have been selected as a potential candidate for further screening for the position of [shift manager] within MOLOCH Corporation. To continue with this potential venture, please complete the following instructions:</span>
-          </span>
-        </a>
-
-        <a class="feature-card" href="games/temporality/">
-          <span class="feature-media"><span class="feature-series">Game 61/100</span><b aria-hidden="true">T</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2014 · Game 61/100</span>
-            <strong>Temporality</strong>
-            <span>Interactive Reflection; a music video(game) featuring Transitivity by Julie Buchanan . “ Tem­po­ral­ity got to me, as I sus­pect it will you. “- PC Gamer</span>
-          </span>
-        </a>
-
-        <a class="feature-card" href="games/bottle-rockets/">
-          <span class="feature-media"><span class="feature-series">Game 46/100</span><b aria-hidden="true">BR</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2014 · Game 46/100</span>
-            <strong>Bottle Rockets</strong>
-            <span>Bottle Rockets is a music videogame about a mother and her daughter with Alberto Balsalm by Aphex Twin as the featured song. “the game had forever changed the song for me. There are emotions and memories attached to it that weren’t before. It means much more to me now.” – Kill Screen</span>
-          </span>
-        </a>
-
-        <a class="feature-card" href="games/an-occurrence-at-owl-creek-bridge/">
-          <span class="feature-media"><span class="feature-series">Game 9/100</span><b aria-hidden="true">AO</b></span>
-          <span class="feature-copy">
-            <span class="feature-kicker">2012 · Game 9/100</span>
-            <strong>An Occurrence at Owl Creek Bridge</strong>
-            <span>An Occurrence at Owl Creek Bridge is a short 5 to 10 minute game adaptation of the Civil War story by the same name written by Ambrose Bierce. Besides the title screen, there are no words within the game spoken or written, allowing the player to immerse themselves within the story. The original story can be read here . “A testament to how video games can be used to tell a story.” – IndieGameMag</span>
-          </span>
-        </a>
-      </div>
-    </section>
-
-    <section class="band archive-band" id="archive" aria-labelledby="archive-title">
-      <div class="section-heading archive-heading">
-        <div>
-          <p class="eyebrow">Complete series</p>
-          <h2 id="archive-title">100 Games in 5 Years</h2>
-          <p class="section-note">Every game is represented. Two project pages contain multi-game sets.</p>
-        </div>
-        <div class="archive-heading-side">
-          <p class="count" id="result-summary" role="status" aria-live="polite" aria-atomic="true"><span id="visible-count">0</span> project pages</p>
-          <a class="text-index-link" href="archive/">Complete text index</a>
-        </div>
-      </div>
-      <div class="archive-tools">
-        <div class="quick-routes" aria-label="Quick routes">
-          <span>Pick a door</span>
-          <button type="button" data-preset="play-now">Play something now</button>
-          <button type="button" data-preset="nonsense">Give me nonsense</button>
-          <button type="button" data-preset="serious">Get serious</button>
-          <button type="button" data-preset="off-screen">Go off-screen</button>
-          <button type="button" data-preset="made-fast">Made in a day</button>
-          <button type="button" data-preset="decorated">The decorated ones</button>
-        </div>
-        <div class="archive-utility" role="search">
-          <label class="control search-control" for="search"><span>Search</span><input id="search" type="search" placeholder="Title, credit, category, award"></label>
-          <label class="control" for="sort"><span>Sort</span><select id="sort">
-            <option value="series-desc">Series: 100 to 1</option>
-            <option value="series-asc">Series: 1 to 100</option>
-            <option value="newest">Year: newest first</option>
-            <option value="oldest">Year: oldest first</option>
-            <option value="title">Title: A to Z</option>
-            <option value="fastest">Build time: fastest first</option>
-            <option value="longest">Build time: longest first</option>
-          </select></label>
-          <label class="control" for="year"><span>Year</span><select id="year"><option value="all">All years</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option></select></label>
-          <button class="surprise-button" id="surprise-me" type="button">Surprise me</button>
-          <button class="reset-button" id="reset-filters" type="button">Reset</button>
-        </div>
-        <div class="facet-groups" aria-label="Archive filters">
-          <fieldset class="facet-group"><legend>Status</legend><div>
-            <button class="facet is-active" type="button" data-group="status" data-value="all" aria-pressed="true">All<span>91</span></button>
-            <button class="facet facet-playable" type="button" data-group="status" data-value="playable" aria-pressed="false">Playable<span>88</span></button>
-            <button class="facet facet-recognition" type="button" data-group="status" data-value="recognized" aria-pressed="false">Recognized<span>18</span></button>
-          </div></fieldset>
-          <fieldset class="facet-group facet-format"><legend>Format</legend><div><button class="facet" type="button" data-group="formats" data-value="digital" aria-pressed="false">Digital<span>73</span></button><button class="facet" type="button" data-group="formats" data-value="analog" aria-pressed="false">Analog<span>12</span></button><button class="facet" type="button" data-group="formats" data-value="intermedia" aria-pressed="false">Intermedia<span>4</span></button></div></fieldset>
-          <fieldset class="facet-group"><legend>Context</legend><div><button class="facet" type="button" data-group="contexts" data-value="jam" aria-pressed="false">Jam<span>30</span></button><button class="facet" type="button" data-group="contexts" data-value="personal" aria-pressed="false">Personal<span>7</span></button><button class="facet" type="button" data-group="contexts" data-value="serious" aria-pressed="false">Serious<span>22</span></button><button class="facet" type="button" data-group="contexts" data-value="silly" aria-pressed="false">Silly<span>54</span></button><button class="facet" type="button" data-group="contexts" data-value="interactive-fiction" aria-pressed="false">Interactive Fiction<span>5</span></button><button class="facet" type="button" data-group="contexts" data-value="music" aria-pressed="false">Music Videogames<span>6</span></button></div></fieldset>
-          <fieldset class="facet-group"><legend>Platform</legend><div><button class="facet" type="button" data-group="platforms" data-value="web" aria-pressed="false">Online<span>46</span></button><button class="facet" type="button" data-group="platforms" data-value="pc" aria-pressed="false">PC<span>68</span></button><button class="facet" type="button" data-group="platforms" data-value="mac" aria-pressed="false">Mac<span>4</span></button></div></fieldset>
-        </div>
-        <details class="more-filters">
-          <summary>More ways in</summary>
-          <div class="facet-groups facet-groups-more">
-            <fieldset class="facet-group"><legend>Recognition</legend><div><button class="facet" type="button" data-group="recognition" data-value="award-winning" aria-pressed="false">Award Winning<span>8</span></button><button class="facet" type="button" data-group="recognition" data-value="exhibited" aria-pressed="false">Exhibited<span>18</span></button></div></fieldset>
-            <fieldset class="facet-group"><legend>Do something</legend><div><button class="facet" type="button" data-group="access" data-value="online" aria-pressed="false">Play online<span>46</span></button><button class="facet" type="button" data-group="access" data-value="download" aria-pressed="false">Download<span>20</span></button><button class="facet" type="button" data-group="access" data-value="watch" aria-pressed="false">Watch<span>61</span></button><button class="facet" type="button" data-group="access" data-value="rules" aria-pressed="false">Rules / print<span>10</span></button></div></fieldset>
-            <fieldset class="facet-group"><legend>Build time</legend><div><button class="facet" type="button" data-group="pace" data-value="day-or-less" aria-pressed="false">One day or less<span>20</span></button><button class="facet" type="button" data-group="pace" data-value="days" aria-pressed="false">Days<span>20</span></button><button class="facet" type="button" data-group="pace" data-value="weeks" aria-pressed="false">Weeks<span>20</span></button><button class="facet" type="button" data-group="pace" data-value="months-plus" aria-pressed="false">Months+<span>23</span></button></div></fieldset>
+    </div>
+    <a class="email" href="mailto:just404it@gmail.com">Contact <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+    <button id="menu-toggle" type="button" class="round" aria-expanded="false" aria-label="Menu" aria-controls="menu" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 8h18M3 16h18"/>
+</svg><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5l14 14M5 19 19 5"/>
+</svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero frame" aria-labelledby="name">
+  <div class="intro">
+    <p class="eyebrow role"><span class="cursor" aria-hidden="true"></span> Game designer &amp; writer</p>
+    <h1 id="name">James Earl<br>Cox III<span class="stop">.</span></h1>
+    <p class="statement">I make games, films, and things that don’t quite fit either category.</p>
+    <div class="actions">
+      <a class="primary" href="#work">Explore work <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 3v17m-7-7 7 7 7-7"/>
+</svg></a>
+      <a class="textlink" href="archive/">100 Games in 5 Years <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></a>
+    </div>
+  </div>
+  <section class="shelf" aria-label="Featured games" aria-roledescription="carousel">
+    <div class="filetab"><span class="eyebrow">Featured games</span></div>
+    <div class="folio">
+      <div id="slides" aria-live="polite" aria-atomic="false">
+        <article class="slide" id="slide-1" aria-label="1 of 5" aria-roledescription="slide">
+          <a href="games/echeese-zone/" class="show-art" aria-label="Explore eCheese Zone">
+            <img width="720" height="405" fetchpriority="high" src="assets/work/echeese-zone.webp" alt="A tiny wedge of cheese moves through a bright orange mouth.">
+            <span class="pop"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="games/echeese-zone/">eCheese Zone</a></h2>
+              <p>IGF Nuovo Award finalist · Co-creator</p>
+            </div>
           </div>
-        </details>
-        <div class="active-filters" id="active-filters" hidden>
-          <span>Active</span>
-          <div id="active-filter-list"></div>
-        </div>
+        </article>
+        <article class="slide" id="slide-2" aria-label="2 of 5" aria-roledescription="slide" hidden>
+          <a href="games/temporality/" class="show-art" aria-label="Explore Temporality">
+            <img width="720" height="405" loading="lazy" src="assets/work/temporality.webp" alt="A red pixel figure runs between soldiers on a grey battlefield.">
+            <span class="pop"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="games/temporality/">Temporality</a></h2>
+              <p>Music game · Creator</p>
+            </div>
+          </div>
+        </article>
+        <article class="slide" id="slide-3" aria-label="3 of 5" aria-roledescription="slide" hidden>
+          <a href="games/bundle-kitt/" class="show-art" aria-label="Explore Bundle Kitt">
+            <img width="720" height="405" loading="lazy" src="assets/work/bundle-kitt.webp" alt="A pink cat peeks out of a window over bright flowers.">
+            <span class="pop"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="games/bundle-kitt/">Bundle Kitt</a></h2>
+              <p>Adventure · Creator</p>
+            </div>
+          </div>
+        </article>
+        <article class="slide" id="slide-4" aria-label="4 of 5" aria-roledescription="slide" hidden>
+          <a href="games/dont-kill-the-cow/" class="show-art" aria-label="Explore Don’t Kill the Cow">
+            <img width="720" height="405" loading="lazy" src="assets/work/dont-kill-the-cow.webp" alt="A pixel figure stands between a red barn and a cornfield.">
+            <span class="pop"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="games/dont-kill-the-cow/">Don’t Kill the Cow</a></h2>
+              <p>Experimental game · Creator</p>
+            </div>
+          </div>
+        </article>
+        <article class="slide" id="slide-5" aria-label="5 of 5" aria-roledescription="slide" hidden>
+          <a href="games/you-must-be-18-or-older-to-enter/" class="show-art" aria-label="Explore You Must be 18 or Older to Enter">
+            <img width="720" height="405" loading="lazy" src="assets/work/you-must-be-18-or-older-to-enter.webp" alt="The title appears in white type on a black computer screen.">
+            <span class="pop"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="games/you-must-be-18-or-older-to-enter/">You Must be 18 or Older to Enter</a></h2>
+              <p>Horror · For adults · Co-creator</p>
+            </div>
+          </div>
+        </article>
       </div>
-      <div class="portfolio-grid" id="portfolio-grid"></div>
-      <noscript><p class="noscript-index">JavaScript is off. The <a href="archive/">complete text index</a> still has every project.</p></noscript>
-    </section>
+      <div class="slide-controls" hidden>
+        <button type="button" data-delta="-1" aria-controls="slides" aria-label="Previous game"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21 12H4m7 7-7-7 7-7"/>
+</svg></button>
+        <span id="counter" aria-hidden="true">01<span> / </span>05</span>
+        <button type="button" data-delta="1" aria-controls="slides" aria-label="Next game"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></button>
+      </div>
+    </div>
+  </section>
+</section>
 
-    <section class="band elsewhere" id="elsewhere" aria-labelledby="elsewhere-title">
-      <div class="section-heading">
-        <p class="eyebrow">Elsewhere</p>
-        <h2 id="elsewhere-title">The work refuses to stay on one website.</h2>
+<section id="work" class="frame slab" aria-labelledby="work-title">
+  <div class="section-head">
+    <h2 id="work-title">Selected work</h2>
+    <a class="textlink" href="https://www.just404it.com/credits/">All credits <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+  </div>
+  <div class="project-pair">
+    <article class="project">
+      <a class="poster broadcast" href="https://www.just404it.com/credits/#artificial-adventure" aria-label="Artificial Adventure at Slamdance">
+<svg class="art" aria-hidden="true" viewBox="0 0 720 370" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#2b2064"/><stop offset=".48" stop-color="#b95989"/><stop offset=".9" stop-color="#ffc18b"/></linearGradient>
+    <linearGradient id="halo" x2="0" y2="1"><stop stop-color="#fff5b5"/><stop offset="1" stop-color="#fc9760"/></linearGradient>
+    <path id="pine" d="M0 0l-7 24h4l-9 18h5l-10 20h34L7 42h5L3 24h4Z"/>
+    <pattern width="12" height="4" patternUnits="userSpaceOnUse" id="raster"><path d="M0 .5h12" stroke="#201433" stroke-width="1" opacity=".12"/></pattern>
+    <path id="star" d="M-1-7h2v6h5v2H1v6h-2V1h-5v-2h5Z"/>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h720v370H0z"/>
+  <g fill="#fff2c9">
+    <use href="#star" x="94" y="86"/><use href="#star" x="517" y="105"/><use href="#star" x="280" y="116"/><use href="#star" x="443" y="51"/>
+<rect x="25" y="30" width="1" height="1" opacity="0.4"/><rect x="164" y="73" width="2" height="2" opacity="0.6"/><rect x="303" y="59" width="3" height="3" opacity="0.8"/><rect x="442" y="131" width="1" height="1" opacity="0.4"/><rect x="581" y="3" width="2" height="2" opacity="0.6"/><rect x="10" y="104" width="3" height="3" opacity="0.8"/><rect x="149" y="5" width="1" height="1" opacity="0.4"/><rect x="288" y="135" width="2" height="2" opacity="0.6"/><rect x="427" y="65" width="3" height="3" opacity="0.8"/><rect x="566" y="81" width="1" height="1" opacity="0.4"/><rect x="705" y="40" width="2" height="2" opacity="0.6"/><rect x="134" y="85" width="3" height="3" opacity="0.8"/><rect x="273" y="73" width="1" height="1" opacity="0.4"/><rect x="412" y="4" width="2" height="2" opacity="0.6"/><rect x="551" y="21" width="3" height="3" opacity="0.8"/><rect x="690" y="124" width="1" height="1" opacity="0.4"/><rect x="119" y="27" width="2" height="2" opacity="0.6"/><rect x="258" y="16" width="3" height="3" opacity="0.8"/><rect x="397" y="91" width="1" height="1" opacity="0.4"/><rect x="536" y="109" width="2" height="2" opacity="0.6"/><rect x="675" y="70" width="3" height="3" opacity="0.8"/><rect x="104" y="117" width="1" height="1" opacity="0.4"/><rect x="243" y="107" width="2" height="2" opacity="0.6"/><rect x="382" y="40" width="3" height="3" opacity="0.8"/><rect x="521" y="59" width="1" height="1" opacity="0.4"/><rect x="660" y="21" width="2" height="2" opacity="0.6"/><rect x="89" y="69" width="3" height="3" opacity="0.8"/><rect x="228" y="60" width="1" height="1" opacity="0.4"/><rect x="367" y="137" width="2" height="2" opacity="0.6"/><rect x="506" y="14" width="3" height="3" opacity="0.8"/><rect x="645" y="120" width="1" height="1" opacity="0.4"/><rect x="74" y="26" width="2" height="2" opacity="0.6"/><rect x="213" y="18" width="3" height="3" opacity="0.8"/><rect x="352" y="96" width="1" height="1" opacity="0.4"/><rect x="491" y="117" width="2" height="2" opacity="0.6"/><rect x="630" y="81" width="3" height="3" opacity="0.8"/><rect x="59" y="131" width="1" height="1" opacity="0.4"/><rect x="198" y="124" width="2" height="2" opacity="0.6"/><rect x="337" y="60" width="3" height="3" opacity="0.8"/><rect x="476" y="82" width="1" height="1" opacity="0.4"/><rect x="615" y="47" width="2" height="2" opacity="0.6"/>  </g>
+  <circle cx="366" cy="186" r="104" fill="url(#halo)"/>
+  <path d="M70 158h196m-76 8h127m90 8h155m-63-8h144m-524 28h213m40 15h165" fill="none" stroke="#feaa91" stroke-width="4"/>
+  <path d="M0 221l91-74 48 36 43-20 85 49 28-10 50 24 78-38 21 9 57-38 36 6 61-32 122 40v197H0Z" fill="#ac567b"/>
+  <path d="M0 137l54 17 39 30 46 12 24 21 51 5 83 42 105-4 70-29 35-4 86-47 53-21 52-43 22 12v242H0Z" fill="#63396c"/>
+  <path d="M0 191l60 12 69 43 149 26 135 9 71-19 101-18 92-44 43-9v179H0Z" fill="#352455"/>
+  <path d="M0 130l158 125 105 23 100 15 133-12 62-21 96-77 66-15v202H0Z" fill="#1c1537"/>
+  <g fill="#1c1537">
+<use href="#pine" transform="translate(0 98.0) scale(2.8)"/><use href="#pine" transform="translate(720 130.0) scale(2.7)"/><use href="#pine" transform="translate(91 144.51999999999998) scale(2.5599999999999996)"/><use href="#pine" transform="translate(667 141.62) scale(2.47)"/><use href="#pine" transform="translate(6 64.32) scale(2.32)"/><use href="#pine" transform="translate(614 153.24) scale(2.24)"/><use href="#pine" transform="translate(97 110.84) scale(2.08)"/><use href="#pine" transform="translate(561 164.86) scale(2.0100000000000002)"/><use href="#pine" transform="translate(12 92.64) scale(1.8399999999999999)"/><use href="#pine" transform="translate(686 142.36) scale(1.7800000000000002)"/><use href="#pine" transform="translate(103 139.16) scale(2.8)"/><use href="#pine" transform="translate(633 153.98000000000002) scale(2.7)"/><use href="#pine" transform="translate(18 58.959999999999994) scale(2.5599999999999996)"/><use href="#pine" transform="translate(580 165.60000000000002) scale(2.47)"/><use href="#pine" transform="translate(109 167.48000000000002) scale(2.32)"/><use href="#pine" transform="translate(705 81.1) scale(2.24)"/><use href="#pine" transform="translate(24 87.28) scale(2.08)"/><use href="#pine" transform="translate(652 154.72) scale(2.0100000000000002)"/><use href="#pine" transform="translate(115 133.8) scale(1.8399999999999999)"/><use href="#pine" transform="translate(599 166.34) scale(1.7800000000000002)"/><use href="#pine" transform="translate(30 115.6) scale(2.8)"/><use href="#pine" transform="translate(546 177.96) scale(2.7)"/><use href="#pine" transform="translate(121 162.12) scale(2.5599999999999996)"/><use href="#pine" transform="translate(671 155.46) scale(2.47)"/><use href="#pine" transform="translate(36 81.92) scale(2.32)"/><use href="#pine" transform="translate(618 167.08) scale(2.24)"/><use href="#pine" transform="translate(127 128.44) scale(2.08)"/><use href="#pine" transform="translate(565 178.7) scale(2.0100000000000002)"/><use href="#pine" transform="translate(42 110.24000000000001) scale(1.8399999999999999)"/><use href="#pine" transform="translate(690 94.19999999999999) scale(1.7800000000000002)"/><use href="#pine" transform="translate(133 156.76) scale(2.8)"/><use href="#pine" transform="translate(637 167.82) scale(2.7)"/><use href="#pine" transform="translate(48 76.56) scale(2.5599999999999996)"/><use href="#pine" transform="translate(584 179.44) scale(2.47)"/><use href="#pine" transform="translate(139 185.07999999999998) scale(2.32)"/><use href="#pine" transform="translate(709 94.94) scale(2.24)"/><use href="#pine" transform="translate(54 104.88) scale(2.08)"/><use href="#pine" transform="translate(656 106.56) scale(2.0100000000000002)"/><use href="#pine" transform="translate(145 151.39999999999998) scale(1.8399999999999999)"/><use href="#pine" transform="translate(603 180.18) scale(1.7800000000000002)"/>  </g>
+  <path d="M285 370 365 311 221 258l161 49 137-64-111 68 62 59Z" fill="#ff927a"/>
+  <path d="M315 370 374 310l-116-38 123 35 96-43-81 50 30 56Z" fill="#ffdc99"/>
+  <g stroke="#271a3d" fill="#ffe6bd" stroke-width="4">
+    <path d="M254 278v-86m0 0-48 1-11-13 10-12 49 1ZM482 267v-84m0 0h46l11-12-11-12h-46"/>
+    <path d="M244 181h-34m6-6-6 6 6 6m275-16h34m-6 6 6-6-6-6" fill="none"/>
+  </g>
+  <path fill="#291736" d="M365 261h17v6h5v11h-5v5h7v7h5v16h-7v22h-9v-19h-5v19h-9v-22h-7v-16h4v-7h7v-5h-5v-11h2z"/>
+  <path d="M0 0h720v370H0z" fill="url(#raster)"/>
+</svg>        <span class="pop"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></span>
+      </a>
+      <div class="project-body">
+        <p class="eyebrow">Director · Slamdance DIG 2025</p>
+        <h3><a href="https://www.just404it.com/credits/#artificial-adventure">Artificial Adventure</a></h3>
+        <p>Twitch viewers voted on the next turn in an AI-assisted story. In the room, people played with four buttons.</p>
+        <a class="textlink project-link" href="https://www.just404it.com/credits/#artificial-adventure">Festival credit <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
       </div>
-      <div class="elsewhere-grid">
-        <a href="https://www.seempoint.com/"><span>Studio</span><strong>Seemingly Pointless</strong><small>Games and collaborative work</small></a>
-        <a href="https://just404it.itch.io/"><span>Play</span><strong>itch.io</strong><small>Downloads and browser games</small></a>
-        <a href="https://www.llamageddonfilm.com/"><span>Film</span><strong>Llamageddon</strong><small>A killer space llama remains involved</small></a>
+    </article>
+    <article class="project">
+      <a class="poster time" href="games/temporality/" aria-label="Temporality">
+        <img src="assets/work/temporality.webp" width="720" height="370" alt="A red pixel figure runs between soldiers on a grey battlefield.">
+        <span class="pop"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></span>
+      </a>
+      <div class="project-body">
+        <p class="eyebrow">Creator · Music game</p>
+        <h3><a href="games/temporality/">Temporality</a></h3>
+        <p>Two keys let you move forward and backward through a soldier’s life. The music keeps going either way.</p>
+        <a class="textlink project-link" href="https://just404it.itch.io/temporality">Play on itch.io <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
       </div>
-    </section>
-  </main>
+    </article>
+  </div>
+  <article class="collection" id="archive">
+    <div class="collection-text">
+      <p class="eyebrow">2012–2017</p>
+      <h3>100 Games<br>in 5 Years</h3>
+      <p>I gave myself five years to finish a hundred games. Some needed a computer. Others needed a park or a stack of business cards.</p>
+      <a class="primary" href="archive/">Browse the archive <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></a>
+    </div>
+    <div class="mosaic" aria-hidden="true">
+      <div><img src="assets/work/hot-cup.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/bundle-kitt.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/moloch-zero.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/dont-kill-the-cow.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/temporality.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/computer-pupdog.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/mermay.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/australia-repopulates-the-world-the-game.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/the-duck-game.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/2001-a-space-masquerade.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/hermitug.webp" width="210" height="145" alt="" loading="lazy"></div>
+      <div><img src="assets/work/you-must-be-18-or-older-to-enter.webp" width="210" height="145" alt="" loading="lazy"></div>
+    </div>
+  </article>
+</section>
 
-  <footer class="footer">
-    <a class="mark" href="./" aria-label="JUST404IT home"><img src="assets/brand/just404it-wordmark.svg" alt="JUST404IT"></a>
-    <p>James Earl Cox III · Games and other evidence</p>
-  </footer>
-  <script src="data/portfolio.js"></script>
-  <script src="assets/site.js"></script>
+<section class="frame about slab" id="about" aria-labelledby="about-title">
+  <div>
+    <h2 id="about-title">About me</h2>
+    <div class="story">
+      <p>I co-founded <a href="https://www.seempoint.com/">Seemingly Pointless</a>. Our escape room, <a href="games/echeese-zone/">eCheese Zone</a>, locks you out for an hour if you skip the instructions.</p>
+      <p>I co-wrote and starred in <a href="https://www.just404it.com/films/">Llamageddon</a>. At Northeastern University, I studied how to turn personal stories into games.</p>
+      <p>I earned my MFA at the USC School of Cinematic Arts.</p>
+    </div>
+    <div class="actions links">
+      <a href="https://www.just404it.com/research/">Research <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+      <a href="https://www.just404it.com/writing/">Writing <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+      <a href="https://www.just404it.com/films/">Film <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+    </div>
+  </div>
+  <div class="credits" id="credits">
+    <h3>Credits &amp; press</h3>
+    <ul class="timeline">
+      <li><a href="games/step-right-up/"><span class="mono">2026</span><span><strong>Step Right Up!</strong><span class="credit">Co-creator · Game design &amp; art</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></a></li>
+      <li><a href="https://www.just404it.com/credits/#artificial-adventure"><span class="mono">2025</span><span><strong>Artificial Adventure</strong><span class="credit">Director · Slamdance DIG</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a></li>
+      <li><a href="https://www.just404it.com/credits/#design"><span class="mono">2022</span><span><strong>WWE 2K22</strong><span class="credit">Additional Design · As James Cox</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a></li>
+      <li><a href="games/echeese-zone/"><span class="mono">2019</span><span><strong>eCheese Zone</strong><span class="credit">Nuovo Award finalist · IGF</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17m-7-7 7 7-7 7"/>
+</svg></a></li>
+      <li><a href="https://www.forbes.com/pictures/585ad7114bbe6f1f20e97c35/james-earl-cox-iii-26/"><span class="mono">2017</span><span><strong>Forbes 30 Under 30</strong><span class="credit">Games</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a></li>
+    </ul>
+    <a href="https://www.just404it.com/accolades/" class="textlink">Press &amp; awards <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+  </div>
+</section>
+</main>
+<footer class="frame" id="elsewhere">
+  <div class="feet">
+    <div><a class="brand" href="./" aria-label="Just404it home">
+  <img class="on-dark" width="42" height="42" src="assets/brand/just404it-icon-dark.svg" alt="">
+  <img class="on-light" width="42" height="42" src="assets/brand/just404it-icon.svg" alt="">
+  <img class="on-dark wordmark" width="123" height="26" src="assets/brand/just404it-wordmark-light.svg" alt="just404it">
+  <img class="on-light wordmark" width="123" height="26" src="assets/brand/just404it-wordmark.svg" alt="just404it">
+</a><span class="motto">Not Real, Not Nothing</span></div>
+    <div><p class="eyebrow">Elsewhere</p>
+      <a href="https://just404it.itch.io/">itch.io <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+      <a href="https://github.com/just404it">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+      <a href="https://www.just404it.com/">just404it.com <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+    </div>
+    <div><p class="eyebrow">Explore</p>
+      <a href="archive/">100 Games</a>
+      <a href="https://www.just404it.com/credits/">Credits <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+      <a href="https://www.just404it.com/accolades/">Press &amp; awards <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a>
+    </div>
+    <div><p class="eyebrow">Contact</p><a class="address" href="mailto:just404it@gmail.com">just404it@gmail.com <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 18 18 6M6 6h12v12"/>
+</svg></a></div>
+  </div>
+  <div class="baseline"><span>© James Earl Cox III</span><a href="#top">Back to top <span class="turn"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 3v17m-7-7 7 7 7-7"/>
+</svg></span></a></div>
+</footer>
 </body>
 </html>

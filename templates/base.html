@@ -1,0 +1,105 @@
+{% macro icon(name, size=20) -%}
+<svg aria-hidden="true" width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+{% if name=='up' %}<path d="M6 18 18 6M6 6h12v12"/>
+{% elif name=='right' %}<path d="M3 12h17m-7-7 7 7-7 7"/>
+{% elif name=='left' %}<path d="M21 12H4m7 7-7-7 7-7"/>
+{% elif name=='down' %}<path d="M12 3v17m-7-7 7 7 7-7"/>
+{% elif name=='day' %}<circle cx="12" cy="12" r="4"/><path d="M12 1.8v2m0 16.4v2M1.8 12h2m16.4 0h2M4.8 4.8l1.4 1.4m11.6 11.6 1.4 1.4M4.8 19.2l1.4-1.4M17.8 6.2l1.4-1.4"/>
+{% elif name=='night' %}<path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/>
+{% elif name=='system' %}<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3"/>
+{% elif name=='menu' %}<path d="M3 8h18M3 16h18"/>
+{% elif name=='cross' %}<path d="M5 5l14 14M5 19 19 5"/>
+{% elif name=='play' %}<path d="M6 4v16l13-8Z" fill="currentColor"/>
+{% elif name=='search' %}<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>
+{% elif name=='dice' %}<rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h0m8 8h0m-4-4h0m4-4h0m-8 8h0"/>
+{% elif name=='folder' %}<path d="M2.5 5a2 2 0 0 1 2-2H10l3 3h6.5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2z"/>
+{% endif %}
+</svg>
+{%- endmacro %}
+{% macro brand() -%}
+<a class="brand" href="{{ base or './' }}" aria-label="Just404it home">
+  <img class="on-dark" width="42" height="42" src="{{ base }}assets/brand/just404it-icon-dark.svg" alt="">
+  <img class="on-light" width="42" height="42" src="{{ base }}assets/brand/just404it-icon.svg" alt="">
+  <img class="on-dark wordmark" width="123" height="26" src="{{ base }}assets/brand/just404it-wordmark-light.svg" alt="just404it">
+  <img class="on-light wordmark" width="123" height="26" src="{{ base }}assets/brand/just404it-wordmark.svg" alt="just404it">
+</a>
+{%- endmacro %}
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<meta name="author" content="{{ author }}">
+<meta name="theme-color" content="#15121f">
+{% if public %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="just404it">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:image" content="{{ site }}assets/brand/just404it-social-card.png">
+<meta property="og:image:alt" content="Just404it — Not Real, Not Nothing">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{% else %}
+<meta name="robots" content="noindex,follow">
+{% endif %}
+<link rel="icon" type="image/png" href="{{ base }}assets/brand/favicon.png">
+<link rel="icon" type="image/svg+xml" href="{{ base }}assets/brand/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base }}assets/brand/just404it-icon-180.png">
+<link rel="preload" as="font" href="{{ base }}assets/type/inter.woff2" type="font/woff2" crossorigin>
+<script src="{{ base }}assets/theme.js"></script>
+<link rel="stylesheet" href="{{ base }}assets/site.css">
+<script defer src="{{ base }}assets/site.js"></script>
+{% if view=='archive' %}<script defer src="{{ base }}assets/archive.js"></script>{% endif %}
+{% block head %}{% endblock %}
+</head>
+<body class="{{ view }}" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast frame">
+  {{ brand() }}
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="{{ base }}#work">Work</a>
+    <a href="{{ base }}archive/"{% if view=='archive' %} aria-current="page"{% endif %}>100 Games</a>
+    <a href="{{ base }}#about">About</a>
+    <a href="https://github.com/just404it">GitHub {{ icon('up',15) }}</a>
+  </nav>
+  <div class="controls">
+    <div class="appearance" hidden>
+      <button aria-expanded="false" aria-controls="themes" aria-label="Choose appearance" title="Appearance" class="round" id="appearance">{{ icon('day',19) }}</button>
+      <div hidden id="themes" role="group" aria-label="Appearance">
+      {% for key,label,shape in [('dark','Dark','night'),('light','Light','day'),('system','System','system')] %}
+        <button type="button" data-pref="{{ key }}" aria-pressed="false">{{ icon(shape,17) }} {{ label }}</button>
+      {% endfor %}
+      </div>
+    </div>
+    <a class="email" href="mailto:just404it@gmail.com">Contact {{ icon('up',16) }}</a>
+    <button id="menu-toggle" type="button" class="round" aria-expanded="false" aria-label="Menu" aria-controls="menu" hidden>{{ icon('menu') }}{{ icon('cross') }}</button>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="frame" id="elsewhere">
+  <div class="feet">
+    <div>{{ brand() }}<span class="motto">Not Real, Not Nothing</span></div>
+    <div><p class="eyebrow">Elsewhere</p>
+      <a href="https://just404it.itch.io/">itch.io {{ icon('up',14) }}</a>
+      <a href="https://github.com/just404it">GitHub {{ icon('up',14) }}</a>
+      <a href="{{ home }}">just404it.com {{ icon('up',14) }}</a>
+    </div>
+    <div><p class="eyebrow">Explore</p>
+      <a href="{{ base }}archive/">100 Games</a>
+      <a href="{{ home }}credits/">Credits {{ icon('up',14) }}</a>
+      <a href="{{ home }}accolades/">Press &amp; awards {{ icon('up',14) }}</a>
+    </div>
+    <div><p class="eyebrow">Contact</p><a class="address" href="mailto:just404it@gmail.com">just404it@gmail.com {{ icon('up',14) }}</a></div>
+  </div>
+  <div class="baseline"><span>© James Earl Cox III</span><a href="#top">Back to top <span class="turn">{{ icon('down',15) }}</span></a></div>
+</footer>
+</body>
+</html>

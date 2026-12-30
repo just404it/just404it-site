@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="frame empty">
+  <p class="eyebrow">Just404it</p>
+  <h1>{% if error %}Page not found{% else %}100 Games in 5 Years{% endif %}</h1>
+  <div class="actions"><a class="primary" href="{{ base }}archive/">Browse the archive {{ icon('right',17) }}</a>
+  <a class="textlink" href="{{ base or './' }}">Home {{ icon('up',16) }}</a></div>
+</section>
+{% endblock %}

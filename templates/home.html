@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block head %}
+<link rel="preload" as="image" href="{{ featured[0].image }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "James Earl Cox III",
+    "alternateName": "Just404it",
+    "jobTitle": "Game designer and writer",
+    "url": "{{ home }}",
+    "sameAs": ["https://github.com/just404it", "https://just404it.itch.io/", "https://www.imdb.com/name/nm7304659/"]
+  }
+}
+</script>
+{% endblock %}
+{% block content %}
+<section class="hero frame" aria-labelledby="name">
+  <div class="intro">
+    <p class="eyebrow role"><span class="cursor" aria-hidden="true"></span> Game designer &amp; writer</p>
+    <h1 id="name">James Earl<br>Cox III<span class="stop">.</span></h1>
+    <p class="statement">I make games, films, and things that don’t quite fit either category.</p>
+    <div class="actions">
+      <a class="primary" href="#work">Explore work {{ icon('down',18) }}</a>
+      <a class="textlink" href="archive/">100 Games in 5 Years {{ icon('right',17) }}</a>
+    </div>
+  </div>
+  <section class="shelf" aria-label="Featured games" aria-roledescription="carousel">
+    <div class="filetab"><span class="eyebrow">Featured games</span></div>
+    <div class="folio">
+      <div id="slides" aria-live="polite" aria-atomic="false">
+      {% for p in featured %}
+        <article class="slide" id="slide-{{ loop.index }}" aria-label="{{ loop.index }} of {{ featured|length }}" aria-roledescription="slide"{% if not loop.first %} hidden{% endif %}>
+          <a href="{{ p.path }}" class="show-art" aria-label="Explore {{ p.title }}">
+            <img width="720" height="405" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} src="{{ p.image }}" alt="{{ p.alt }}">
+            <span class="pop">{{ icon('up',22) }}</span>
+          </a>
+          <div class="caption">
+            <div>
+              <h2><a href="{{ p.path }}">{{ p.title }}</a></h2>
+              <p>{% if loop.first %}IGF Nuovo Award finalist{% elif p.slug=='you-must-be-18-or-older-to-enter' %}Horror · For adults{% else %}{{ p.type }}{% endif %} · {{ p.role|replace('Game creator','Creator') }}</p>
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+      </div>
+      <div class="slide-controls" hidden>
+        <button type="button" data-delta="-1" aria-controls="slides" aria-label="Previous game">{{ icon('left',20) }}</button>
+        <span id="counter" aria-hidden="true">01<span> / </span>05</span>
+        <button type="button" data-delta="1" aria-controls="slides" aria-label="Next game">{{ icon('right',20) }}</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section id="work" class="frame slab" aria-labelledby="work-title">
+  <div class="section-head">
+    <h2 id="work-title">Selected work</h2>
+    <a class="textlink" href="{{ home }}credits/">All credits {{ icon('up',17) }}</a>
+  </div>
+  <div class="project-pair">
+    <article class="project">
+      <a class="poster broadcast" href="{{ home }}credits/#artificial-adventure" aria-label="Artificial Adventure at Slamdance">
+        {% include "signal.svg" %}
+        <span class="pop">{{ icon('up',20) }}</span>
+      </a>
+      <div class="project-body">
+        <p class="eyebrow">Director · Slamdance DIG 2025</p>
+        <h3><a href="{{ home }}credits/#artificial-adventure">Artificial Adventure</a></h3>
+        <p>Twitch viewers voted on the next turn in an AI-assisted story. In the room, people played with four buttons.</p>
+        <a class="textlink project-link" href="{{ home }}credits/#artificial-adventure">Festival credit {{ icon('up',16) }}</a>
+      </div>
+    </article>
+    <article class="project">
+      <a class="poster time" href="games/temporality/" aria-label="Temporality">
+        <img src="assets/work/temporality.webp" width="720" height="370" alt="{{ projects['temporality'].alt }}">
+        <span class="pop">{{ icon('right',20) }}</span>
+      </a>
+      <div class="project-body">
+        <p class="eyebrow">Creator · Music game</p>
+        <h3><a href="games/temporality/">Temporality</a></h3>
+        <p>Two keys let you move forward and backward through a soldier’s life. The music keeps going either way.</p>
+        <a class="textlink project-link" href="https://just404it.itch.io/temporality">Play on itch.io {{ icon('up',16) }}</a>
+      </div>
+    </article>
+  </div>
+  <article class="collection" id="archive">
+    <div class="collection-text">
+      <p class="eyebrow">2012–2017</p>
+      <h3>100 Games<br>in 5 Years</h3>
+      <p>I gave myself five years to finish a hundred games. Some needed a computer. Others needed a park or a stack of business cards.</p>
+      <a class="primary" href="archive/">Browse the archive {{ icon('right',18) }}</a>
+    </div>
+    <div class="mosaic" aria-hidden="true">
+    {% for slug in ['hot-cup','bundle-kitt','moloch-zero','dont-kill-the-cow','temporality','computer-pupdog','mermay','australia-repopulates-the-world-the-game','the-duck-game','2001-a-space-masquerade','hermitug','you-must-be-18-or-older-to-enter'] %}
+      <div><img src="{{ projects[slug].image }}" width="210" height="145" alt="" loading="lazy"></div>
+    {% endfor %}
+    </div>
+  </article>
+</section>
+
+<section class="frame about slab" id="about" aria-labelledby="about-title">
+  <div>
+    <h2 id="about-title">About me</h2>
+    <div class="story">
+      <p>I co-founded <a href="https://www.seempoint.com/">Seemingly Pointless</a>. Our escape room, <a href="games/echeese-zone/">eCheese Zone</a>, locks you out for an hour if you skip the instructions.</p>
+      <p>I co-wrote and starred in <a href="{{ home }}films/">Llamageddon</a>. At Northeastern University, I studied how to turn personal stories into games.</p>
+      <p>I earned my MFA at the USC School of Cinematic Arts.</p>
+    </div>
+    <div class="actions links">
+      <a href="{{ home }}research/">Research {{ icon('up',15) }}</a>
+      <a href="{{ home }}writing/">Writing {{ icon('up',15) }}</a>
+      <a href="{{ home }}films/">Film {{ icon('up',15) }}</a>
+    </div>
+  </div>
+  <div class="credits" id="credits">
+    <h3>Credits &amp; press</h3>
+    <ul class="timeline">
+      {% for year,name,job,url in [
+        ('2026','Step Right Up!','Co-creator · Game design & art','games/step-right-up/'),
+        ('2025','Artificial Adventure','Director · Slamdance DIG',home+'credits/#artificial-adventure'),
+        ('2022','WWE 2K22','Additional Design · As James Cox',home+'credits/#design'),
+        ('2019','eCheese Zone','Nuovo Award finalist · IGF','games/echeese-zone/'),
+        ('2017','Forbes 30 Under 30','Games','https://www.forbes.com/pictures/585ad7114bbe6f1f20e97c35/james-earl-cox-iii-26/')
+      ] %}
+      <li><a href="{{ url }}"><span class="mono">{{ year }}</span><span><strong>{{ name }}</strong><span class="credit">{{ job }}</span></span>{{ icon('up' if url.startswith('https') else 'right',18) }}</a></li>
+      {% endfor %}
+    </ul>
+    <a href="{{ home }}accolades/" class="textlink">Press &amp; awards {{ icon('up',17) }}</a>
+  </div>
+</section>
+{% endblock %}

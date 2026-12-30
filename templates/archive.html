@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="frame library" id="archive" aria-labelledby="archive-title">
+  <div class="library-head">
+    <div>
+      <p class="eyebrow role"><span class="cursor" aria-hidden="true"></span> 2012–2017</p>
+      <h1 id="archive-title">100 Games in 5 Years</h1>
+      <p>A hundred games, from a stubborn cow to a very cold cat.</p>
+    </div>
+    <div class="actions">
+      <a class="textlink" href="https://www.gamedeveloper.com/design/10-lessons-from-making-100-games-in-5-years">What I learned {{ icon('up',16) }}</a>
+      <a class="textlink" href="{{ home }}node-lab/">Explore the map {{ icon('up',16) }}</a>
+    </div>
+  </div>
+  <form id="filters" role="search" aria-label="Filter the archive" hidden>
+    <label class="find"><span class="sr">Game title or number</span>{{ icon('search',18) }}
+      <input id="search" type="search" name="q" placeholder="Game title or number" autocomplete="off" maxlength="120">
+    </label>
+    <label><span class="sr">Year</span>
+      <select name="year" id="year">
+        <option value="">All years</option>
+        {% for y in years %}<option value="{{ y }}">{{ y }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr">Format</span>
+      <select name="type" id="kind">
+        <option value="">All formats</option>
+        {% for value,label in [('digital','Digital'),('analog','Analog'),('web','Browser'),('tabletop','Tabletop'),('jam','Game jam'),('interactive-fiction','Interactive fiction'),('outdoor','Outdoor')] %}
+          <option value="{{ value }}">{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="order"><span class="sr">Sort games</span>
+      <select name="order" id="sort">
+        <option value="last">Newest first</option>
+        <option value="first">Oldest first</option>
+        <option value="abc">Title A–Z</option>
+      </select>
+    </label>
+    <button type="button" class="primary" id="surprise">{{ icon('dice',19) }} Surprise me</button>
+    <div class="filter-bottom">
+      <output id="found">{{ archive|length }} projects</output>
+      <label class="check"><input type="checkbox" name="open"> Store links</label>
+      <button type="reset" class="reset">Reset</button>
+    </div>
+  </form>
+  <div id="no-results" hidden>
+    <p>No games match those filters.</p>
+    <button class="primary" id="reset-archive" type="button">Show all games</button>
+  </div>
+  <div id="entries">
+  {% for p in archive %}
+    <a class="entry" id="n{{ p.number }}" href="{{ base }}{{ p.path }}"
+       data-n="{{ p.number }}" data-title="{{ p.title }}" data-key="{{ p.numbers|join(' ') }} {{ p.title }}"
+       data-year="{{ p.year }}" data-type="{{ p.tags|join(' ') }}" data-link="{{ 1 if p.links else 0 }}">
+      <div class="thumb">
+      {% if p.image %}
+        <img width="440" height="280" src="{{ base }}{{ p.image }}" alt="" {% if loop.index>6 %}loading="lazy"{% endif %}>
+      {% else %}
+        <span class="typemark" aria-hidden="true">{{ p.display }}</span>
+      {% endif %}
+      </div>
+      <div class="entry-title">
+        <span class="mono">{{ p.display }}</span>
+        <span>{{ p.title }}</span>{{ icon('right',16) }}
+      </div>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% endblock %}
