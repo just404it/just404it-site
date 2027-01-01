@@ -176,7 +176,10 @@ select{min-width:117px;padding-inline:14px;font-weight:490;letter-spacing:-.02em
 .game-art img{width:100%;height:auto;max-height:595px;object-fit:contain}
 .game-art.typemark{min-height:330px}
 .clippings{background:var(--sheet);border-radius:20px;padding:clamp(27px,3.4vw,52px)}
-.clippings h2{margin-bottom:29px}
+.clippings .press-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.clippings .press-title h2{margin:0}
+.clippings .press-title .game-art{flex:0 0 clamp(62px,7vw,84px);aspect-ratio:538/799;margin:0;background:#33101d;border-radius:10px}
+.clippings .press-title img{display:block;mix-blend-mode:screen;filter:grayscale(1) brightness(3.5) contrast(5)}
 .clippings a{padding:21px 0;border-top:1px solid var(--border);font-size:1.18rem;letter-spacing:-.036em;font-weight:640}
 .clippings a:last-child{padding-bottom:0}
 .clippings small{margin-top:5px;letter-spacing:-.015em}

@@ -19,13 +19,18 @@
       {% if not game.links and game.slug!='step-right-up' %}<a class="primary" href="{{ game.origin }}">Project notes {{ icon('up',16) }}</a>{% endif %}
       </div>
     </div>
-    {% if game.image %}
+    {% if game.image and game.slug!='step-right-up' %}
     <figure class="game-art">
       <img width="900" height="560" fetchpriority="high" src="{{ base }}{{ game.image }}" alt="{{ game.alt }}">
     </figure>
     {% elif game.slug=='step-right-up' %}
     <aside class="clippings" aria-label="Step Right Up coverage">
-      <h2>Press &amp; events</h2>
+      <div class="press-title">
+        <h2>Press &amp; events</h2>
+        <figure class="game-art">
+          <img width="538" height="799" src="{{ base }}{{ game.image }}" alt="{{ game.alt }}">
+        </figure>
+      </div>
       <a href="https://super.magfest.org/activities-gaming-indie-games-indie-arcade-2027-showcase/"><span>Super MAGFest Indie Arcade<small>Selected for January 2027</small></span>{{ icon('up') }}</a>
       <a href="https://www.killscreen.com/wondervilles-new-cabinet-step-right-up-crosses-a-zoltar-machine-with-vector-graphics/"><span>Inside the cabinet<small>Kill Screen · August 2026</small></span>{{ icon('up') }}</a>
       <a href="https://www.wonderville.nyc/events/777-birthday"><span>Cabinet debut in Brooklyn<small>Wonderville · June 2026</small></span>{{ icon('up') }}</a>
