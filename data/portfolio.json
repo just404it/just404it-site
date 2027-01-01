@@ -445,8 +445,8 @@
   ],
   "role": "Game creator",
   "description": "Two young lovers from the moon have to assemble a party to save their world.",
-  "image": "",
-  "alt": "",
+  "image": "assets/work/moon-legacy-fallen-angels.webp",
+  "alt": "Two silhouettes frame a moon dotted with yellow lights.",
   "links": []
  },
  {
@@ -464,8 +464,8 @@
   ],
   "role": "Programmer",
   "description": "The first game where my only job was programming.",
-  "image": "",
-  "alt": "",
+  "image": "assets/work/charlie-made-a-brown.webp",
+  "alt": "Charlie stands beneath the title on an orange background.",
   "links": [
    {
     "label": "Game Jolt",
