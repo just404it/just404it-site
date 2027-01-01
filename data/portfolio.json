@@ -64,7 +64,7 @@
   "role": "Game creator",
   "description": "A one-day game, made just before Bundle Kitt.",
   "image": "assets/work/ancient-temple-of-the-sacred-snails.webp",
-  "alt": "A pink snail fills the foreground of a stone maze.",
+  "alt": "A pink snail greets the player at the entrance to a stone maze.",
   "links": [
    {
     "label": "itch.io",
@@ -345,6 +345,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/FoxBox/245818"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/fox-box-chalk.webp",
+    "alt": "A chalkboard on the grass reads “Le Fox Du Box” beside a drawing of a fox.",
+    "width": 900,
+    "height": 900
    }
   ]
  },
@@ -884,7 +892,7 @@
   "role": "Game creator",
   "description": "again.",
   "image": "assets/work/tomatoes.webp",
-  "alt": "The title fills a close-up of red tomatoes.",
+  "alt": "The word “Tomatoes” fills two lines over a close-up of tomatoes.",
   "links": [
    {
     "label": "itch.io",
@@ -939,7 +947,7 @@
   "role": "Game creator",
   "description": "An interactive story in Twine about a boy, a girl and a general.",
   "image": "assets/work/i-can-feel-it-coming-in-the-air-tonight.webp",
-  "alt": "Blue choices interrupt a passage of white text about a pier.",
+  "alt": "Four blue choices appear beneath a passage about Seaview Pier.",
   "links": [
    {
     "label": "itch.io",
@@ -1084,7 +1092,7 @@
   "role": "Game creator",
   "description": "You wipe the sweat from your head.",
   "image": "assets/work/burn-baby-burn.webp",
-  "alt": "A few short lines of text appear against black.",
+  "alt": "Three lines about the heat appear in white on black. The word “head” is yellow.",
   "links": [
    {
     "label": "itch.io",
@@ -1242,9 +1250,17 @@
   ],
   "role": "",
   "description": "Two games made with the USC Interactive Media & Games class of 2017.",
-  "image": "",
-  "alt": "",
-  "links": []
+  "image": "assets/work/bottom_feeders-games.webp",
+  "alt": "Rock-a-Bye Shrimpie shows how to rock a baby shrimp with the keyboard.",
+  "links": [],
+  "stills": [
+   {
+    "image": "assets/work/shrimp-tacos.webp",
+    "alt": "Two shrimp face each other from taco shells on a split screen.",
+    "width": 315,
+    "height": 250
+   }
+  ]
  },
  {
   "slug": "pit-adventure",
@@ -1499,6 +1515,14 @@
    {
     "label": "Game Jolt",
     "url": "https://gamejolt.com/games/cat-herder/28683"
+   }
+  ],
+  "stills": [
+   {
+    "image": "assets/work/cat-herder-field.webp",
+    "alt": "A clown stands among cats of different colors in a grassy field.",
+    "width": 500,
+    "height": 500
    }
   ]
  },
@@ -2079,7 +2103,7 @@
   "role": "Game creator",
   "description": "Two people can finish the game and have entirely different reasons to be offended.",
   "image": "assets/work/be-offended-by-this.webp",
-  "alt": "Small red and green squares float between blue bars.",
+  "alt": "A blue frame surrounds a red square and a green square.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2126,7 +2150,7 @@
   "role": "Co-creator",
   "description": "The mole people must pay. Press any key.",
   "image": "assets/work/the-mole-people-must-pay.webp",
-  "alt": "A pale creature with dark eyes looks out from a tunnel.",
+  "alt": "A hand reaches down to pet a wide-eyed mole.",
   "links": [
    {
     "label": "Game Jolt",
@@ -2311,8 +2335,8 @@
   ],
   "role": "Prototype team lead",
   "description": "A treasure hunt inspired by Lemmings. I led a student team through the prototype.",
-  "image": "",
-  "alt": "",
+  "image": "assets/work/minianda-janes.webp",
+  "alt": "Three explorers in pith helmets line up beneath the Minianda Janes title.",
   "links": []
  },
  {
@@ -2615,7 +2639,7 @@
   "role": "Game creator",
   "description": "A playable demonstration of the four types of metafiction I wrote about in my essay.",
   "image": "assets/work/metafiction-in-videogames.webp",
-  "alt": "The Metafiction in Videogames title above a green pixel character.",
+  "alt": "Two green figures with square heads wear striped ties and red shoes.",
   "links": [
    {
     "label": "Game Jolt",

@@ -8,7 +8,7 @@
   <div class="single-layout">
     <div class="synopsis">
       <p class="eyebrow role">{% if game.number %}No. {{ game.display }}{% else %}{{ game.type }}{% endif %}{% if game.year %} · {{ game.year }}{% endif %}</p>
-      <h1 id="game-title" class="{% if game.title|length > 33 %}long{% endif %}">{{ game.title }}</h1>
+      <h1 id="game-title" class="{% if game.title|length > 33 or game.title.split()|map('length')|max > 11 %}long{% endif %}">{{ game.title }}</h1>
       <p class="statement">{{ game.description }}</p>
       {% if game.role %}<p class="contribution"><span>My role</span>{{ game.role }}</p>{% endif %}
       <div class="actions">

@@ -77,7 +77,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .shelf::before{content:'';z-index:-2;position:absolute;inset:22px 11px 40px 24px;background:#705baa;border-radius:19px 16px 0 0;transform:rotate(-1.6deg);transform-origin:center left}
 .folio{position:relative;background:var(--folder);color:var(--ink);border-radius:0 20px 20px 20px;padding:13px 13px 0}
 .show-art{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;background:#201738;border-radius:10px}
-.show-art img,.thumb img,.mosaic img{width:100%;height:100%;object-fit:cover}
+.show-art img,.mosaic img{width:100%;height:100%;object-fit:cover}
+.thumb img{width:100%;height:100%;object-fit:contain}
 .slide:first-child .show-art img{position:absolute;top:-26%;left:-17.1%;width:134.2%;height:134.2%;max-width:none}
 .pop{position:absolute;top:16px;right:16px;justify-content:center;width:42px;height:42px;background:#fffaf2;color:var(--ink);border-radius:50%;box-shadow:0 2px 12px #17002620}
 .slide .show-art:focus-visible,.folio a:focus-visible,.folio button:focus-visible{outline-color:var(--ink);outline-offset:3px}
@@ -186,13 +187,13 @@ select{min-width:117px;padding-inline:14px;font-weight:490;letter-spacing:-.02em
 .empty{padding-block:var(--pad)}
 .empty h1{margin-top:20px}
 @media(prefers-reduced-motion:no-preference){
-  .poster .art,.poster>img,.thumb img,.show-art img,.pop{transition:transform .48s var(--ease)}
+  .poster .art,.poster>img,.show-art img,.pop{transition:transform .48s var(--ease)}
   .primary,.email,.round,.menu a,.textlink,.slide-controls button{transition:color .2s,background-color .2s}
   .slide:not([hidden]) .show-art img{animation:reveal .29s var(--ease)}
   @keyframes reveal{from{opacity:.67;transform:scale(1.02)}to{opacity:1;transform:scale(1)}}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
-  .poster:hover .art,.poster:hover>img,.show-art:hover img,.entry:hover img{transform:scale(1.04)}
+  .poster:hover .art,.poster:hover>img,.show-art:hover img{transform:scale(1.04)}
   .poster:hover .pop,.show-art:hover .pop{transform:translate(3px,-3px)}
 }
 @media(max-width:1180px){
